@@ -139,7 +139,7 @@ window.COURSE = {
       file: "lectures/MRI_course_Lecture6.pdf", lab: "weight",
       links: [["Brain", "https://mrimaster.com/index-3.html"], ["C-spine", "https://mrimaster.com/PLAN%20C%20SPINE.html"], ["T-spine", "https://mrimaster.com/PLAN%20T%20SPINE.html"], ["L-spine", "https://mrimaster.com/PLAN%20L%20SPINE.html"]],
       points: [
-        "A practical topic: brain and spine protocols as published on mrimaster.com, shown here as an interactive scanner console.",
+        "A practical module: brain and spine protocols as published on mrimaster.com, shown here as an interactive scanner console.",
         "For each exam: positioning, coil, centring point, indications, then the sequence list with planning, coverage and parameters.",
         "Turn on Challenge mode to hide sequence names and guess the weighting from TR, TE and TI alone."
       ],
@@ -161,7 +161,7 @@ window.COURSE = {
       file: "lectures/MRI_course_Lecture7.pdf", lab: "time",
       links: [["Chest", "https://mrimaster.com/PLAN%20CHEST.html"], ["Sternum", "https://mrimaster.com/PLAN%20STRNUM.html"], ["Breast", "https://mrimaster.com/PLAN%20BREASE.html"], ["Kidneys", "https://mrimaster.com/PLAN%20MRI%20KIDNEYS.html"], ["Liver", "https://mrimaster.com/PLAN%20LIVER.html"], ["MRCP", "https://mrimaster.com/PLAN%20MRCP.html"]],
       points: [
-        "A practical topic: chest, sternum, breast, kidney and liver protocols from mrimaster.com, shown as an interactive scanner console.",
+        "A practical module: chest, sternum, breast, kidney and liver protocols from mrimaster.com, shown as an interactive scanner console.",
         "Breathing is the main challenge, so breath-hold sequences, respiratory gating and saturation bands are everywhere.",
         "Dynamic post-contrast imaging is timed to arterial, portal venous and delayed phases."
       ],
@@ -169,7 +169,7 @@ window.COURSE = {
         { q: "Why is spoiled GRE common in liver and chest imaging?", a: ["It allows breath-hold T1 imaging", "Best T2", "Immune to susceptibility", "Highest SNR"], c: 0,
           why: "It is fast enough for a single breath-hold and suits post-contrast imaging." },
         { q: "With respiratory artefact, what is often preferred over long-ETL FSE?", a: ["Conventional SE or breath-hold sequences", "Longer ETL", "Narrower bandwidth", "More NEX only"], c: 0,
-          why: "FSE is not always compatible with respiratory motion (topic 5)." },
+          why: "FSE is not always compatible with respiratory motion (module 5)." },
         { q: "What does MRCP image?", a: ["Biliary and pancreatic ducts", "Coronary arteries", "Spinal cord", "Cartilage"], c: 0,
           why: "Heavily T2-weighted images show static fluid in the ducts." },
         { q: "Why is coherent GRE used in angiography?", a: ["It is flow-sensitive", "It is slow", "It nulls blood", "No gradients needed"], c: 0,
@@ -183,7 +183,7 @@ window.COURSE = {
       file: "lectures/MRI_course_Lecture8.pdf", lab: "ir",
       links: [["Shoulder", "https://mrimaster.com/PLAN%20SHOULDER.html"], ["Ankle", "https://mrimaster.com/PLAN%20ANKLE.html"], ["Knee", "https://mrimaster.com/PLAN%20KNEE.html"], ["Hip", "https://mrimaster.com/PLAN%20HIPS.html"], ["Foot", "https://mrimaster.com/PLAN%20FOOT.html"]],
       points: [
-        "A practical topic: shoulder, knee, hip, ankle and foot protocols from mrimaster.com, shown as an interactive scanner console.",
+        "A practical module: shoulder, knee, hip, ankle and foot protocols from mrimaster.com, shown as an interactive scanner console.",
         "Notice how often PD fat-sat and STIR appear: fat suppression reveals marrow oedema and joint fluid.",
         "Dedicated small coils and small FOV give the resolution joints need."
       ],
@@ -273,7 +273,7 @@ window.COURSE = {
         { src: "Software & parameters", name: "FSE T2 blurring", sim: "blur", clue: "Soft edges on FSE images",
           cause: "With long ETL, weak late echoes fill outer k-space lines that carry detail.",
           look: "Blurred edges, especially between tissues with different T2.",
-          fix: "Shorter ETL, smaller phase FOV, or wider bandwidth (at the cost of SNR), as in topic 5." },
+          fix: "Shorter ETL, smaller phase FOV, or wider bandwidth (at the cost of SNR), as in module 5." },
         { src: "Software & parameters", name: "EPI distortion and N/2 ghost", sim: "epi", clue: "Stretched DWI near the sinuses with a half-FOV ghost",
           cause: "EPI's very low phase-direction bandwidth makes it sensitive to inhomogeneity; odd/even echo mismatch creates a ghost.",
           look: "Stretching or compression at air–bone interfaces, and a faint copy shifted by half the FOV.",
@@ -327,7 +327,7 @@ window.COURSE = {
         { q: "Parallel lines near the cord/CSF border are called:", a: ["Gibbs (truncation)", "Aliasing", "Zipper", "Susceptibility"], c: 0,
           why: "Too few samples at sharp edges; fix with a larger matrix. Can mimic a syrinx." },
         { q: "Which artefact is linked to a long ETL in FSE?", a: ["Blurring", "Aliasing", "Chemical shift", "Zipper"], c: 0,
-          why: "Weak late echoes fill the outer k-space lines (topic 5)." },
+          why: "Weak late echoes fill the outer k-space lines (module 5)." },
         { q: "A black line around kidneys and liver on opposed-phase GRE is:", a: ["India ink (2nd-kind chemical shift)", "Aliasing", "Gibbs", "Magic angle"], c: 0,
           why: "Voxels with fat and water in opposed phase cancel." },
         { q: "Supraspinatus shows intermediate signal on PD only, not on T2. Most likely?", a: ["Magic angle", "Full-thickness tear", "Zipper", "Aliasing"], c: 0,

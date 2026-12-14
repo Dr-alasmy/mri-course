@@ -255,7 +255,7 @@ function ring(pct, label) {
 function homeHTML() {
   const L = C.lectures.map(l => {
     const m = mastery(l.n);
-    return `<a class="lec" href="#topic-${l.n}">${ring(m && m.pct, l.n)}<div><h3>${esc(l.title)}</h3><div class="st">${m ? `Understanding ${m.pct}%${m.mis ? ` · ${m.mis} misconception${m.mis > 1 ? 's' : ''}` : ''}` : `${l.quiz.length} self-check questions`}</div></div></a>`;
+    return `<a class="lec" href="#module-${l.n}">${ring(m && m.pct, l.n)}<div><h3>${esc(l.title)}</h3><div class="st">${m ? `Understanding ${m.pct}%${m.mis ? ` · ${m.mis} misconception${m.mis > 1 ? 's' : ''}` : ''}` : `${l.quiz.length} self-check questions`}</div></div></a>`;
   }).join('');
   return `
 <section class="hero">
@@ -264,7 +264,7 @@ function homeHTML() {
       <h1>${esc(C.title)}</h1>
       <p class="lead">You are inside the scanner. Each white arrow is a hydrogen proton precessing around B0. Raise the field, pick a flip angle, then send an RF pulse and watch the magnetisation tip over and relax.</p>
       <div class="who"><div class="av">AA</div><div><b>${esc(C.instructor)}</b><span>${esc(C.role)}</span></div></div>
-      <div class="cta"><a class="btn white" href="#topics">Start the topics</a><a class="btn ghost" href="#scan">My understanding scan</a></div>
+      <div class="cta"><a class="btn white" href="#modules">Start the modules</a><a class="btn ghost" href="#scan">My understanding scan</a></div>
     </div>
     <div class="bore">
       <canvas id="spin" role="img" aria-label="Protons precessing in the scanner bore with the net magnetisation vector and FID signal"></canvas>
@@ -279,15 +279,15 @@ function homeHTML() {
     </div>
   </div>
   <div class="wrap facts">
-    <div><b>${C.lectures.length}</b><span>interactive topics</span></div>
+    <div><b>${C.lectures.length}</b><span>interactive modules</span></div>
     <div><b>${totalQ}</b><span>confidence-based self-check questions</span></div>
     <div><b>${P.length}</b><span>scan protocols on a scanner console</span></div>
   </div>
 </section>
 
-<section class="band" id="topics">
+<section class="band" id="modules">
   <div class="wrap">
-    <div class="head"><h2>Course path</h2><p class="mute">The ring around each topic number fills as you prove your understanding in its self-check.</p></div>
+    <div class="head"><h2>Course path</h2><p class="mute">The ring around each module number fills as you prove your understanding in its self-check.</p></div>
     <div class="path">${L}</div>
   </div>
 </section>
@@ -304,7 +304,7 @@ function homeHTML() {
 
 <section class="band" id="videos">
   <div class="wrap">
-    <div class="head"><h2>Supporting videos</h2><p class="mute">Two selected series that support the topics. Play here, or open the full series on YouTube.</p></div>
+    <div class="head"><h2>Supporting videos</h2><p class="mute">Two selected series that support the modules. Play here, or open the full series on YouTube.</p></div>
     <div class="vids">${C.videos.map(v => v.items.map(it => `
       <div class="vid"><div class="vbox" data-id="${esc(it.id)}"><button class="play" type="button" aria-label="Play ${esc(v.series)}"></button></div>
       <div class="in"><h3>${esc(v.series)}</h3><p class="mute small" style="margin:0 0 8px">${esc(v.note)}</p><a class="chip" href="https://www.youtube.com/watch?v=${esc(it.id)}" target="_blank" rel="noopener">Open on YouTube</a></div></div>`).join('')).join('')}
@@ -316,11 +316,11 @@ function homeHTML() {
   <div class="wrap">
     <div class="head"><h2>References and papers</h2></div>
     <div class="lib">
-      <div><h3>Topic slides</h3><div class="files">${C.lectures.map(l => `<a class="chip" href="${esc(l.file)}" target="_blank" rel="noopener">Topic ${l.n} slides (PDF)</a>`).join('')}</div>
-        <p class="note">Some slide sets point to external material (mrimaster.com, Prezi); that content is built into the topic pages.</p></div>
+      <div><h3>Module slides</h3><div class="files">${C.lectures.map(l => `<a class="chip" href="${esc(l.file)}" target="_blank" rel="noopener">Module ${l.n} slides (PDF)</a>`).join('')}</div>
+        <p class="note">Some slide sets point to external material (mrimaster.com, Prezi); that content is built into the module pages.</p></div>
       <div><h3>Textbooks</h3>${C.books.map(b => `<div class="ref"><b>${esc(b.t)}</b><div class="by">${esc(b.by)} · ${esc(b.ed)}</div><div class="small">${esc(b.use)}</div></div>`).join('')}
         <p class="note">Textbooks are copyrighted, so they are listed for reference only. Borrow them from the university library.</p></div>
-      <div><h3>Papers</h3>${C.papers.map(p => `<div class="ref"><b>${esc(p.t)}</b><div class="by">${esc(p.by)} · ${esc(p.src)}</div><a class="chip" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a> <a class="chip" href="#topic-${p.lec}">Topic ${p.lec}</a></div>`).join('')}
+      <div><h3>Papers</h3>${C.papers.map(p => `<div class="ref"><b>${esc(p.t)}</b><div class="by">${esc(p.by)} · ${esc(p.src)}</div><a class="chip" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI</a> <a class="chip" href="#module-${p.lec}">Module ${p.lec}</a></div>`).join('')}
         <h3 style="margin-top:22px">Useful sites</h3>
         <div class="chips"><a class="chip" href="https://mrimaster.com" target="_blank" rel="noopener">mrimaster.com</a>${C.safetyLinks.map(([t, u]) => `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div></div>
     </div>
@@ -386,7 +386,7 @@ const LABS = {
         <label>Echo time TE: <span class="v" id="tev"></span><input type="range" id="te" min="5" max="200" step="5" value="15"></label>
         <canvas class="plot" id="p2" aria-label="T2 decay curves"></canvas>
         <div class="bars" id="wb"></div>
-        <p class="note">Signal = PD × (1 − e^(−TR/T1)) × e^(−TE/T2). Thresholds from topic 4: T1 (TR 300–800, TE 10–30), T2 (TR > 1700, TE > 70), PD (TR > 1700, TE 10–30).</p>
+        <p class="note">Signal = PD × (1 − e^(−TR/T1)) × e^(−TE/T2). Thresholds from module 4: T1 (TR 300–800, TE 10–30), T2 (TR > 1700, TE > 70), PD (TR > 1700, TE 10–30).</p>
       </div></div>`;
     const cv = $('#wph', el); let p1, p2;
     const upd = () => {
@@ -419,7 +419,7 @@ const LABS = {
         <canvas class="plot" id="p3" aria-label="Recovery after a 180 degree pulse"></canvas>
         <h3 style="margin:6px 0 0">Null point of each tissue (TI = T1 × ln 2, ms)</h3>
         <div class="bars">${nulls}</div>
-        <p class="note">The 180° pulse flips magnetisation to −Z and it recovers. If a tissue's magnetisation crosses zero when the 90° pulse arrives, its signal disappears (topic 5).</p>
+        <p class="note">The 180° pulse flips magnetisation to −Z and it recovers. If a tissue's magnetisation crosses zero when the 90° pulse arrives, its signal disappears (module 5).</p>
       </div></div>`;
     const cv = $('#iph', el); let p3;
     const upd = () => {
@@ -451,7 +451,7 @@ const LABS = {
         <p class="mute" style="margin:0">Conventional SE</p><div class="big" id="tse"></div>
         <p class="mute" style="margin:0">FSE / TSE</p><div class="big" id="tfse" style="color:var(--rf)"></div>
         <div class="cmp" id="tcmp"></div>
-        <p class="note">From topic 5: an 8-minute SE becomes 1 minute with FSE and ETL 8. But long ETL causes blurring and keeps fat bright on T2.</p>
+        <p class="note">From the slides: an 8-minute SE becomes 1 minute with FSE and ETL 8. But long ETL causes blurring and keeps fat bright on T2.</p>
       </div></div>`;
     const mm = x => { const s = Math.round(x * 60); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
     const upd = () => {
@@ -519,7 +519,7 @@ const LABS = {
     const order = shuffle(items.map((_, i) => i)); let i = 0, sc = 0;
     const show = () => {
       if (i >= order.length) {
-        el.innerHTML = `<div class="ctl" style="max-width:640px"><div class="big">${sc} / ${items.length}</div><p>${sc === items.length ? 'Excellent: you are ready to enter the scan room.' : 'Review the safety checklist in topic 9 and try again.'}</p><div><button class="btn rf" id="sagain">Sort again</button> <a class="btn" href="#topic-9">Topic 9</a></div></div>`;
+        el.innerHTML = `<div class="ctl" style="max-width:640px"><div class="big">${sc} / ${items.length}</div><p>${sc === items.length ? 'Excellent: you are ready to enter the scan room.' : 'Review the safety checklist in module 9 and try again.'}</p><div><button class="btn rf" id="sagain">Sort again</button> <a class="btn" href="#module-9">Module 9</a></div></div>`;
         $('#sagain', el).addEventListener('click', () => { shuffle(order); i = 0; sc = 0; show(); }); return;
       }
       const [t, a, why] = items[order[i]];
@@ -591,7 +591,7 @@ function quizMount(box, lec, only) {
     const cnt = k => res.filter(r => r.cat === k).length, pts = res.reduce((a, r) => a + r.pts, 0), mx = res.length * 3;
     const weak = res.filter(r => r.cat !== 'm').map(r => r.q), m = mastery(lec.n);
     box.innerHTML = `<div class="res">
-      <div class="score"><div><span class="mute small">Confidence points</span><b style="display:block">${pts} / ${mx}</b></div><div><span class="mute small">Your understanding of this topic</span><b style="display:block;color:var(--rf)">${m.pct}%</b></div></div>
+      <div class="score"><div><span class="mute small">Confidence points</span><b style="display:block">${pts} / ${mx}</b></div><div><span class="mute small">Your understanding of this module</span><b style="display:block;color:var(--rf)">${m.pct}%</b></div></div>
       <div class="map" role="table" aria-label="Understanding map">
         <span></span><span class="h">Right answer</span><span class="h">Wrong answer</span>
         <span class="v">Sure</span>
@@ -609,14 +609,14 @@ function quizMount(box, lec, only) {
   };
   if (!only && prev && prev.cats) {
     const m = mastery(lec.n);
-    box.innerHTML = `<p class="q">You scanned this topic before: understanding ${m.pct}%${m.mis ? `, with ${m.mis} misconception${m.mis > 1 ? 's' : ''}` : ''}.</p>
+    box.innerHTML = `<p class="q">You scanned this module before: understanding ${m.pct}%${m.mis ? `, with ${m.mis} misconception${m.mis > 1 ? 's' : ''}` : ''}.</p>
       <div class="cta"><button class="btn rf" id="go">Start the self-check again</button>${prev.cats.some(c => c !== 'm') ? `<button class="btn" id="weak">Only the questions not yet mastered</button>` : ''}</div>`;
     $('#go', box).addEventListener('click', step);
     const wk = $('#weak', box); if (wk) wk.addEventListener('click', () => quizMount(box, lec, prev.cats.map((c, j) => c !== 'm' ? j : -1).filter(j => j >= 0)));
   } else step();
 }
 
-/* ============ Protocol console (topics 6–8) ============ */
+/* ============ Protocol console (modules 6–8) ============ */
 function protoMount(box, list) {
   let cur = 0, sel = 1, chal = false; const guessed = {};
   const first = s => parseFloat(String(s));
@@ -659,7 +659,7 @@ function protoMount(box, list) {
   draw();
 }
 
-/* ============ Artefact finder (topic 10) ============ */
+/* ============ Artefact finder (module 10) ============ */
 function finderMount(box, cat) {
   const groups = [...new Set(cat.map(c => c.src))];
   box.innerHTML = `<p style="margin:0 0 10px;font-weight:600">What do you see in the image?</p>
@@ -681,35 +681,196 @@ function finderMount(box, cat) {
   $$('[data-sim]', box).forEach(a => a.addEventListener('click', () => { try { sessionStorage.setItem('mri-sim', a.dataset.sim); } catch (e) {} }));
 }
 
-/* ============ Topic page ============ */
-function topicHTML(l) {
+/* ============ Module page: designed lesson ============ */
+const B = {
+  intro: b => `<p class="lead2">${esc(b.text)}</p>`,
+  h: b => `<h2 class="sec" ${b.id ? `id="s-${esc(b.id)}"` : ''}>${esc(b.title)}</h2>${b.text ? [].concat(b.text).map(p => `<p>${esc(p)}</p>`).join('') : ''}`,
+  steps: b => `${b.title ? `<h3>${esc(b.title)}</h3>` : ''}<ol class="flow">${b.items.map(([h, p]) => `<li><b>${esc(h)}</b>${p ? `<span>${esc(p)}</span>` : ''}</li>`).join('')}</ol>`,
+  cards: b => `${b.title ? `<h3>${esc(b.title)}</h3>` : ''}<div class="cards">${b.items.map(([t, h, p]) => `<div class="card"><span class="tg">${esc(t)}</span><b>${esc(h)}</b>${p ? `<p>${esc(p)}</p>` : ''}</div>`).join('')}</div>`,
+  compare: b => `${b.title ? `<h3>${esc(b.title)}</h3>` : ''}<div class="scroll tbl"><table class="stack"><thead><tr>${b.head.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map((x, i) => `<td${i ? '' : ' class="rh"'}>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`,
+  callout: b => `<div class="call ${esc(b.kind)}"><b>${{ key: 'Key idea', warn: 'Watch out', tip: 'Good to know' }[b.kind] || 'Note'}</b><p>${esc(b.text)}</p></div>`,
+  think: b => `<div class="think">${b.title ? `<h3>${esc(b.title)}</h3>` : ''}${b.items.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`,
+  formula: b => `<div class="formula">${esc(b.text)}</div>${b.note ? `<p class="note" style="text-align:center">${esc(b.note)}</p>` : ''}`,
+  widget: (b, i) => `<div class="wdg">${b.title ? `<h3>${esc(b.title)}</h3>` : ''}${b.text ? `<p class="mute">${esc(b.text)}</p>` : ''}<div class="wbody" data-w="${esc(b.w)}" id="w${i}"></div></div>`
+};
+function moduleHTML(l) {
   const prev = C.lectures.find(x => x.n === l.n - 1), next = C.lectures.find(x => x.n === l.n + 1);
-  const protos = P.filter(p => p.lec === l.n);
-  const labName = { spin: ['live proton simulation', '#home'], weight: ['image weighting lab', '#lab-weight'], ir: ['STIR and FLAIR lab', '#lab-ir'], time: ['scan time calculator', '#lab-time'], art: ['artefact simulator', '#lab-art'], safety: ['safety sorting game', '#lab-safety'] }[l.lab];
+  const L = (window.LESSONS || {})[l.n] || [];
+  const toc = L.filter(b => b.t === 'h' && b.id);
   return `
 <section class="lhead"><div class="wrap">
   <span class="num" aria-hidden="true">${String(l.n).padStart(2, '0')}</span>
-  <a class="crumb" href="#topics">Topics / Topic ${l.n}</a>
+  <a class="crumb" href="#modules">Modules / Module ${l.n}</a>
   <h1 style="margin-top:8px">${esc(l.title)}</h1>
+  ${toc.length ? `<nav class="toc scroll" aria-label="In this module">${toc.map(b => `<a href="#module-${l.n}" data-to="s-${esc(b.id)}">${esc(b.title)}</a>`).join('')}<a href="#module-${l.n}" data-to="s-check">Self-check</a></nav>` : ''}
 </div></section>
-<section class="band"><div class="wrap lgrid">
-  <div>
-    <h2>Key points</h2>
-    <ol class="points">${l.points.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
-    <div class="chips"><a class="chip rf" href="${esc(l.file)}" target="_blank" rel="noopener">Topic slides (PDF)</a>${labName ? `<a class="chip" href="${labName[1]}">Try it: ${labName[0]}</a>` : ''}${(l.links || []).map(([t, u]) => `<a class="chip" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</div>
-  </div>
+<article class="band"><div class="wrap lesson">
+  ${L.map((b, i) => (B[b.t] || (() => ''))(b, i)).join('')}
+  <h2 class="sec" id="s-recap">In short</h2>
+  <ol class="points">${l.points.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
+</div></article>
+<section class="band alt" id="s-check"><div class="wrap lgrid">
   <div>
     <h2>Check your understanding</h2>
     <p class="mute">Pick an answer, then say how sure you are before you see the solution. The result is a map that separates what you have mastered from what you only think you know.</p>
-    <div class="quiz" id="quiz"></div>
+    <div class="cbox"><b>How confidence scoring works</b><p class="small" style="margin:6px 0 0">Sure: +3 if right, −6 if wrong. Think so: +2 or −2. Guessing: +1 or 0. Honest confidence scores best.</p></div>
+    <p class="small mute" style="margin-top:18px">Original slides: <a href="${esc(l.file)}" target="_blank" rel="noopener">Module ${l.n} PDF</a>${(l.links || []).map(([t, u]) => ` · <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`).join('')}</p>
   </div>
+  <div class="quiz" id="quiz"></div>
 </div></section>
-${protos.length ? `<section class="band alt"><div class="wrap"><div class="head"><h2>Protocol console</h2><p class="mute">Choose an exam, then a sequence, as you would on the scanner.</p></div><div id="proto"></div></div></section>` : ''}
-${l.catalog ? `<section class="band alt"><div class="wrap"><div class="head"><h2>Artefact guide</h2><p class="mute">${l.catalog.length} artefacts grouped by the five sources. Pick what you see to find the culprit.</p></div><div id="finder"></div></div></section>` : ''}
 <section class="band"><div class="wrap pnav">
-  ${prev ? `<a class="btn" href="#topic-${prev.n}">← Topic ${prev.n}: ${esc(prev.title)}</a>` : '<span></span>'}
-  ${next ? `<a class="btn rf" href="#topic-${next.n}">Topic ${next.n}: ${esc(next.title)} →</a>` : `<a class="btn rf" href="#scan">See my understanding scan →</a>`}
+  ${prev ? `<a class="btn" href="#module-${prev.n}">← Module ${prev.n}: ${esc(prev.title)}</a>` : '<span></span>'}
+  ${next ? `<a class="btn rf" href="#module-${next.n}">Module ${next.n}: ${esc(next.title)} →</a>` : `<a class="btn rf" href="#scan">See my understanding scan →</a>`}
 </div></section>`;
+}
+
+/* ---------- inline interactives ---------- */
+const W = {
+  spin(el) {
+    el.innerHTML = `<div class="labgrid"><div class="screen" style="background:var(--mag)"><canvas id="spinx" style="aspect-ratio:1/0.86" role="img" aria-label="Protons precessing with net magnetisation and FID"></canvas></div>
+      <div class="ctl"><label>Flip angle: <span class="v" id="sfa">90°</span><input type="range" id="sfar" min="10" max="180" step="5" value="90"></label>
+      <label>Field strength B0: <span class="v" id="sb0">1.5 T · 63.9 MHz</span><input type="range" id="sb0r" min="0.2" max="7" step="0.1" value="1.5"></label>
+      <label>Tissue <select id="stis">${Object.entries(TIS).map(([k, t]) => `<option value="${k}"${k === 'wm' ? ' selected' : ''}>${t.name}</option>`).join('')}</select></label>
+      <button class="btn rf" id="srf" type="button">Send RF pulse</button><p class="small">Mz <b id="smz">1.00</b> · Mxy <b id="smxy">0.00</b></p>
+      <p class="note">Before the pulse, individual spins precess out of phase and M points along B0. After a 90° pulse M lies in the XY plane and the coil picks up the FID; then T2 dephasing and T1 recovery bring it back.</p></div></div>`;
+    const h = heroSpins($('#spinx', el), { mz: $('#smz', el), mxy: $('#smxy', el) });
+    const upd = () => { h.st.alpha = +$('#sfar', el).value; $('#sfa', el).textContent = h.st.alpha + '°'; const b = +$('#sb0r', el).value; h.st.B0 = b; $('#sb0', el).textContent = `${b.toFixed(1)} T · ${(42.58 * b).toFixed(1)} MHz`; h.st.tis = $('#stis', el).value; };
+    $$('input,select', el).forEach(x => x.addEventListener('input', upd));
+    $('#srf', el).addEventListener('click', () => h.pulse());
+    return () => h.stop();
+  },
+  energy(el) {
+    el.innerHTML = `<div class="labgrid"><div class="levels" id="lv"></div>
+      <div class="ctl"><label>Field strength B0: <span class="v" id="eb">1.5 T</span><input type="range" id="ebr" min="0" max="7" step="0.1" value="1.5"></label>
+      <div class="big" id="ex"></div><p class="mute" style="margin:0">extra protons per million in the low-energy (parallel) state</p>
+      <p class="note">ΔE = γħB0: the gap between the two states grows with B0, and so does the excess that makes the signal. Dots are exaggerated about 100,000 times so you can see the difference.</p></div></div>`;
+    const draw = () => {
+      const b = +$('#ebr', el).value, ex = 3.3 * b, N = 60, up = b ? Math.round(N / 2 + b * 2.6) : N / 2, down = N - up;
+      $('#eb', el).textContent = `${b.toFixed(1)} T`; $('#ex', el).textContent = b ? ex.toFixed(1) : '0';
+      const gap = 30 + b * 22;
+      const row = (n, cls, arrow) => `<div class="lrow">${Array.from({ length: n }, () => `<i class="${cls}">${arrow}</i>`).join('')}</div>`;
+      $('#lv', el).innerHTML = `<div class="lab2">High energy · anti-parallel <b>${down}</b></div>${row(down, 'hi', '↓')}<div class="gap" style="height:${gap}px"><span>ΔE</span></div>${row(up, 'lo', '↑')}<div class="lab2">Low energy · parallel <b>${up}</b></div><div class="b0">${b ? 'B0 ↑' : 'No field: random orientation, equal states'}</div>`;
+    };
+    $('#ebr', el).addEventListener('input', draw); draw();
+  },
+  magnets(el) {
+    const M = [
+      { n: 'Superconducting', f: '1.5–7 T in humans, up to 21 T in animals', v: [5, 5, 2, 1, 5], pts: ['Operates near absolute zero (4.2 K, −270 °C) using cryogens such as liquid helium and nitrogen, which are expensive.', 'No resistance in the wires: very strong currents make a high field without significant heat.', 'Higher field: better SNR, greater contrast and more detailed images.', 'But a larger fringe field.'] },
+      { n: 'Permanent', f: 'Low field', v: [1.5, 1, 0, 5, 1], pts: ['Built from bricks of ferromagnetic material.', 'Can be built as open units: great for claustrophobic patients.', 'Smaller fringe field.', 'Cannot reach high field strengths, and is not easily switched off.'] },
+      { n: 'Resistive electromagnet', f: '0.3 T or less', v: [1.5, 3, 5, 3, 4], pts: ['Coils of normal metal wire such as copper or aluminium.', 'Can be switched on and off.', 'Massive power consumption.', 'Low to middle field strength.'] }
+    ], K = ['Field strength', 'Fringe field', 'Power use', 'Openness', 'Running cost'];
+    let cur = 0;
+    const draw = () => {
+      const m = M[cur];
+      el.innerHTML = `<div class="tabs">${M.map((x, i) => `<button class="tab" aria-selected="${i === cur}" data-m="${i}">${x.n}</button>`).join('')}</div>
+      <div class="labgrid"><div><h3 style="margin-bottom:2px">${m.n}</h3><p class="mute" style="margin:0 0 10px">${m.f}</p><ul class="ticks dot">${m.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>
+      <div class="bars">${K.map((k, i) => `<div><span>${k}</span><i style="width:${m.v[i] / 5 * 100}%;background:${i === 3 ? 'var(--ok)' : 'var(--mag)'}"></i><em></em></div>`).join('')}<p class="note">Bars are relative, for comparison only.</p></div></div>`;
+      $$('[data-m]', el).forEach(b => b.addEventListener('click', () => { cur = +b.dataset.m; draw(); }));
+    };
+    draw();
+  },
+  gradient(el) {
+    el.innerHTML = `<div class="ctl">
+      <label style="display:flex;gap:10px;align-items:center;font-weight:600"><input type="checkbox" id="gon" checked style="width:22px;height:22px;accent-color:var(--rf)"> Slice gradient on</label>
+      <div class="gstrip" id="gs"></div>
+      <div class="labgrid" style="gap:16px"><div class="ctl">
+        <label>Gradient strength: <span class="v" id="gg"></span><input type="range" id="ggr" min="2" max="40" value="10"></label>
+        <label>RF centre frequency (offset): <span class="v" id="gc"></span><input type="range" id="gcr" min="-150" max="150" value="0"></label>
+        <label>RF bandwidth: <span class="v" id="gb"></span><input type="range" id="gbr" min="5" max="60" value="20"></label></div>
+        <div class="ctl"><div class="verdict" id="gv"></div><p class="note">Position along the magnet × gradient = frequency offset (42.58 kHz per mT/m per metre). Only protons whose frequency falls inside the RF bandwidth are excited. Slice thickness = bandwidth ÷ (γ × gradient): stronger gradient or narrower bandwidth gives a thinner slice.</p></div></div></div>`;
+    const draw = () => {
+      const on = $('#gon', el).checked, G = +$('#ggr', el).value, c = +$('#gcr', el).value, bw = +$('#gbr', el).value;
+      $('#gg', el).textContent = `${G} mT/m`; $('#gc', el).textContent = `${c > 0 ? '+' : ''}${c} kHz`; $('#gb', el).textContent = `${bw} kHz`;
+      const pos = Array.from({ length: 11 }, (_, i) => (i - 5) * 2);
+      let n = 0;
+      $('#gs', el).innerHTML = pos.map(cm => {
+        const f = on ? 42.58 * G * cm / 100 : 0, hit = Math.abs(f - c) <= bw / 2; if (hit) n++;
+        return `<div class="gcell${hit ? ' on' : ''}"><b>${(63.87 + f / 1000).toFixed(3)}</b><small>MHz</small><span>${cm > 0 ? '+' : ''}${cm} cm</span></div>`;
+      }).join('');
+      const th = bw / (42.58 * G) * 100;
+      $('#gv', el).textContent = !on ? (n ? 'Every position excited: no slice' : 'Nothing excited') : n ? `Slice ≈ ${th.toFixed(1)} cm thick` : 'RF misses the body: nothing excited';
+    };
+    $$('input', el).forEach(x => x.addEventListener('input', draw)); draw();
+  },
+  field(el) {
+    el.innerHTML = `<div class="labgrid"><div class="ctl">
+      <label>Field strength: <span class="v" id="fb"></span><input type="range" id="fbr" min="0.5" max="7" step="0.5" value="3"></label>
+      <div class="presets"><button class="btn" data-b="1.5">1.5 T</button><button class="btn" data-b="3">3 T</button><button class="btn" data-b="7">7 T</button></div>
+      <div class="cards" id="fc" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div></div>
+      <div class="ctl"><div class="bars" id="fbars"></div><p class="note">SNR rises roughly in proportion to B0; SAR roughly with B0². Chemical shift = 3.5 ppm of the Larmor frequency.</p></div></div>`;
+    const draw = () => {
+      const b = +$('#fbr', el).value, r = b / 1.5;
+      $('#fb', el).textContent = `${b} T`;
+      $('#fc', el).innerHTML = [['Larmor', `${(42.58 * b).toFixed(1)} MHz`], ['Fat–water shift', `${Math.round(149 * b)} Hz`], ['SNR', `${r.toFixed(1)}×`], ['SAR', `${(r * r).toFixed(1)}×`]].map(([a, v]) => `<div class="card"><span class="tg">${a}</span><b style="font-size:24px">${v}</b></div>`).join('');
+      const bar = (k, v, mx, col) => `<div><span>${k}</span><i style="width:${Math.min(100, v / mx * 100)}%;background:${col}"></i><em>${v.toFixed(1)}×</em></div>`;
+      $('#fbars', el).innerHTML = bar('SNR', r, 4.7, 'var(--ok)') + bar('SAR', r * r, 21.8, 'var(--bad)') + bar('Chemical shift', r, 4.7, 'var(--warn)') + bar('Susceptibility', r, 4.7, 'var(--warn)') + `<div><span>T1</span><i style="width:${Math.min(100, 30 + b * 10)}%;background:var(--mag)"></i><em>longer</em></div>`;
+    };
+    $('#fbr', el).addEventListener('input', draw);
+    $$('[data-b]', el).forEach(x => x.addEventListener('click', () => { $('#fbr', el).value = x.dataset.b; draw(); }));
+    draw();
+  },
+  seq(el) {
+    const S = {
+      SE: { n: 'Spin echo', rf: [[60, 90], [260, 180]], echo: [460], te: [60, 460], tr: [60, 900], next: 900, pros: ['Good image quality with high SNR', 'Easy to understand contrast', 'Fewer artefacts', 'T2 is sensitive to pathology'], cons: ['Long scan time', 'Long TR, so not suited to 3D', 'Higher SAR than gradient echo'] },
+      FSE: { n: 'Fast (turbo) spin echo', rf: [[60, 90], [160, 180], [300, 180], [440, 180], [580, 180]], echo: [230, 370, 510, 650], te: [60, 370], tr: [60, 900], next: 900, pros: ['Scan time divided by ETL', 'Higher resolution or more NEX for SNR', 'Replaced SE in CNS, pelvis and MSK'], cons: ['Fat stays bright on T2', 'Blurring with long ETL', 'More flow and motion effects', 'Very loud'] },
+      IR: { n: 'Inversion recovery', rf: [[60, 180], [360, 90], [520, 180]], echo: [680], te: [360, 680], ti: [60, 360], tr: [60, 940], next: 940, pros: ['Good SNR (long TR)', 'Strong T1 contrast and good enhancement', 'Nulls any tissue by choosing TI: STIR, FLAIR'], cons: ['Longer scan time unless combined with FSE'] },
+      GRE: { n: 'Gradient echo', rf: [[60, 'α']], echo: [300], te: [60, 300], tr: [60, 520], next: 520, grad: true, pros: ['Shorter TR and TE: faster', 'Low flip angle deposits less energy', 'More slices per TR; 3D compatible'], cons: ['Hard to get good T2', 'Field inhomogeneity causes signal loss, worse at longer TE', 'Susceptibility and fat–water dephasing'] }
+    };
+    let cur = 'SE';
+    const draw = () => {
+      const s = S[cur], y = 95;
+      const pulse = ([x, a]) => { const hgt = a === 180 ? 62 : a === 90 ? 44 : 30; return `<rect x="${x - 9}" y="${y - hgt}" width="18" height="${hgt}" rx="3" fill="var(--rf)"/><text x="${x}" y="${y - hgt - 6}" text-anchor="middle">${a === 'α' ? 'α' : a + '°'}</text>`; };
+      const echo = x => { let d = `M${x - 40} ${y}`; for (let i = -40; i <= 40; i += 2) { const t = i / 6; d += ` L${x + i} ${y - 34 * (t ? Math.sin(t) / t : 1) * Math.exp(-Math.abs(i) / 30)}`; } return `<path d="${d}" fill="none" stroke="var(--mag)" stroke-width="2.5"/>`; };
+      const span = ([a, b], yy, lab) => `<line x1="${a}" x2="${b}" y1="${yy}" y2="${yy}" stroke="currentColor" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="${(a + b) / 2}" y="${yy - 6}" text-anchor="middle">${lab}</text>`;
+      const grad = s.grad ? `<text x="8" y="178">Gread</text><path d="M60 168 H140 V188 H220 V148 H380 V168 H${s.next}" fill="none" stroke="var(--ok)" stroke-width="2.5"/>` : '';
+      el.innerHTML = `<div class="tabs">${Object.entries(S).map(([k, v]) => `<button class="tab" data-s="${k}" aria-selected="${k === cur}">${v.n}</button>`).join('')}</div>
+      <div class="seqbox"><svg viewBox="0 0 1000 ${s.grad ? 230 : 200}" role="img" aria-label="${esc(s.n)} timing diagram"><defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <text x="8" y="${y - 4}">RF</text><line x1="40" x2="990" y1="${y}" y2="${y}" stroke="currentColor" stroke-opacity=".35"/>
+        ${s.rf.map(pulse).join('')}${pulse([s.next, s.rf[0][1]])}${s.echo.map(echo).join('')}
+        ${span(s.te, 130, 'TE')}${s.ti ? span(s.ti, 22, 'TI') : ''}${span(s.tr, s.grad ? 212 : 160, 'TR')}${grad}</svg></div>
+      <div class="labgrid"><div><h3>Strengths</h3><ul class="ticks">${s.pros.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div><div><h3>Weaknesses</h3><ul class="ticks x">${s.cons.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div></div>`;
+      $$('[data-s]', el).forEach(b => b.addEventListener('click', () => { cur = b.dataset.s; draw(); }));
+    };
+    draw();
+  },
+  screen(el) {
+    const Q = [
+      ['pm', 'Cardiac pacemaker or ICD', 'stop', 'Traditionally an absolute contraindication: all three fields affect function (heating, reprogramming, movement, pacing). Only MR-conditional systems, under specific guidelines.'],
+      ['clip', 'Previous neurosurgery / aneurysm clip', 'check', 'Modern titanium or Elgiloy clips are considered safe; old martensitic steel clips are highly ferrous. Get the operation notes and clip serial number; the radiologist consents the patient.'],
+      ['eye', 'Metal foreign body in the eye (e.g. metalworker)', 'check', 'May lie near vessels or nerves. If in doubt, X-ray the orbits first.'],
+      ['impl', 'Other implants or metal in the body', 'check', 'Check approved lists (mrisafety.com). Cochlear implants, neurostimulators and shunts need specific clearance; most valves, stents and orthopaedic implants are fine at 1.5 T.'],
+      ['preg', 'Pregnant', 'check', 'Prudent approach: avoid in the 1st trimester where possible; otherwise risk versus benefit.'],
+      ['patch', 'Drug patch with foil backing', 'fix', 'Remove it: foil can heat and burn.'],
+      ['heart', 'Previous heart surgery', 'info', 'Sternal wires and valves are usually safe; confirm the device.'],
+      ['dm', 'Diabetic or epileptic', 'info', 'Plan timing, monitoring and medication.'],
+      ['asth', 'Asthmatic or allergies', 'info', 'Caution if contrast is planned.'],
+      ['gfr', 'Contrast planned and GFR below 30', 'stop', 'Gadolinium is contraindicated with GFR < 30.'],
+      ['tat', 'Tattoos or permanent eyeliner', 'info', 'Iron-oxide pigments can heat; warn the patient and use a cold compress if needed.'],
+      ['cl', 'Claustrophobia', 'info', 'Explain, allow a relative, prism glasses, music, good communication.']
+    ];
+    const lvl = { stop: ['Do not scan yet', 'var(--bad)'], check: ['Check before scanning', 'var(--warn)'], fix: ['Fix, then scan', 'var(--warn)'], info: ['Note for the scan', 'var(--mag)'] };
+    el.innerHTML = `<div class="labgrid"><div class="ctl"><div class="screenq">${Q.map(([k, t]) => `<label><input type="checkbox" data-k="${k}"> ${esc(t)}</label>`).join('')}</div></div><div class="ctl"><div class="verdict" id="sv"></div><div id="sl"></div>
+      <p class="note">Always also: remove watch, jewellery (except gold wedding rings), hearing aids, glasses, dentures, prostheses and clothes with metal; gown with no pockets or metal; screen everyone entering the room; check suspicious items with a small bar magnet.</p></div></div>`;
+    const draw = () => {
+      const on = $$('[data-k]', el).filter(c => c.checked).map(c => Q.find(q => q[0] === c.dataset.k));
+      const worst = on.some(q => q[2] === 'stop') ? 'stop' : on.some(q => q[2] === 'check' || q[2] === 'fix') ? 'check' : 'ok';
+      const v = $('#sv', el); v.textContent = { stop: 'Stop: contraindication to resolve', check: 'Checks needed before scanning', ok: on.length ? 'Cleared, with notes' : 'Tick what applies to the patient' }[worst];
+      v.style.background = { stop: 'var(--bad)', check: 'var(--warn)', ok: 'var(--ok)' }[worst];
+      $('#sl', el).innerHTML = on.map(q => `<div class="fb" style="border-color:${lvl[q[2]][1]};margin-top:8px"><h4>${esc(q[1])} · ${lvl[q[2]][0]}</h4><p>${esc(q[3])}</p></div>`).join('');
+    };
+    $$('[data-k]', el).forEach(c => c.addEventListener('change', draw)); draw();
+  }
+};
+let wCleanups = [];
+function mountWidgets(l) {
+  $$('.wbody').forEach(el => {
+    const k = el.dataset.w; let c = null;
+    if (W[k]) c = W[k](el);
+    else if (LABS[k]) c = LABS[k](el);
+    else if (k === 'protocol') protoMount(el, P.filter(p => p.lec === l.n));
+    else if (k === 'finder') finderMount(el, l.catalog);
+    if (typeof c === 'function') wCleanups.push(c);
+  });
 }
 
 /* ============ My understanding scan ============ */
@@ -717,9 +878,9 @@ function scanHTML() {
   const all = load(); let M = 0, X = 0, Lc = 0, G = 0, done = 0;
   C.lectures.forEach(l => { const r = all[l.n]; if (r && r.cats) { done++; r.cats.forEach(c => { if (c === 'm') M++; else if (c === 'x') X++; else if (c === 'l') Lc++; else G++; }); } });
   return `<section class="band scanbg"><div class="wrap">
-    <div class="head"><div><h2>My understanding scan</h2><p class="mute" style="max-width:44em">Each slice is a topic. The more you master, the brighter and sharper the slice. Misconceptions show up as red artefacts to clear. A dark slice has not been scanned yet.</p></div>
+    <div class="head"><div><h2>My understanding scan</h2><p class="mute" style="max-width:44em">Each slice is a module. The more you master, the brighter and sharper the slice. Misconceptions show up as red artefacts to clear. A dark slice has not been scanned yet.</p></div>
       <div style="color:#9fe6ff;font:500 14px ui-monospace,monospace">SERIES: ${esc(C.title)} · ${done}/${C.lectures.length} slices</div></div>
-    <div class="slices">${C.lectures.map(l => { const m = mastery(l.n); return `<a class="slice" href="#topic-${l.n}"><canvas data-n="${l.n}" aria-label="Topic ${l.n} slice"></canvas><div class="lb"><span>SL ${l.n}</span><span>${m ? m.pct + '%' : '—'}</span></div><div class="tt">${esc(l.short)}</div></a>`; }).join('')}</div>
+    <div class="slices">${C.lectures.map(l => { const m = mastery(l.n); return `<a class="slice" href="#module-${l.n}"><canvas data-n="${l.n}" aria-label="Module ${l.n} slice"></canvas><div class="lb"><span>SL ${l.n}</span><span>${m ? m.pct + '%' : '—'}</span></div><div class="tt">${esc(l.short)}</div></a>`; }).join('')}</div>
     <div class="legend"><span><i style="background:#0f8a5f"></i>Mastery ${M}</span><span><i style="background:#b5560b"></i>Fragile ${Lc}</span><span><i style="background:#c4223f"></i>Misconception ${X}</span><span><i style="background:#5d6587"></i>Known gap ${G}</span></div>
     <div class="cta" style="margin-top:22px"><button class="btn ghost" id="reset">Clear all results</button><span id="rconf"></span></div>
     <p class="mute small" style="margin-top:12px">Results are stored in this browser only and are not sent anywhere.</p>
@@ -743,19 +904,21 @@ function drawSlices() {
 const view = $('#view');
 function route() {
   let hsh = (location.hash || '#home').slice(1);
-  const legacy = hsh.match(/^lecture-(\d+)$/); if (legacy) hsh = 'topic-' + legacy[1];
+  const legacy = hsh.match(/^(?:lecture|topic)-(\d+)$/); if (legacy) hsh = 'module-' + legacy[1];
+  if (hsh === 'topics') hsh = 'modules';
   if (hero) { hero.stop(); hero = null; }
   if (labCleanup) { labCleanup(); labCleanup = null; }
+  wCleanups.forEach(f => { try { f(); } catch (e) {} }); wCleanups = [];
   $$('.top nav a').forEach(a => a.removeAttribute('aria-current'));
-  const tm = hsh.match(/^topic-(\d+)$/);
+  const tm = hsh.match(/^module-(\d+)$/);
   if (tm) {
-    const l = C.lectures.find(x => x.n === +tm[1]); if (!l) { location.hash = '#topics'; return; }
-    view.innerHTML = topicHTML(l); scrollTo(0, 0);
+    const l = C.lectures.find(x => x.n === +tm[1]); if (!l) { location.hash = '#modules'; return; }
+    view.innerHTML = moduleHTML(l); scrollTo(0, 0);
     quizMount($('#quiz'), l);
-    const pr = $('#proto'); if (pr) protoMount(pr, P.filter(p => p.lec === l.n));
-    const fd = $('#finder'); if (fd) finderMount(fd, l.catalog);
-    $('.top nav a[href="#topics"]').setAttribute('aria-current', 'page');
-    document.title = `Topic ${l.n}: ${l.title} · ${C.title}`;
+    mountWidgets(l);
+    $$('.toc a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.to); t && t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }));
+    $('.top nav a[href="#modules"]').setAttribute('aria-current', 'page');
+    document.title = `Module ${l.n}: ${l.title} · ${C.title}`;
     return;
   }
   if (hsh === 'scan') {
