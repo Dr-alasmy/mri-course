@@ -1,3 +1,5 @@
+:root{--bg:#fbfaf7;--ink:#152033;--mute:#566175;--line:#e3e6ec;--soft:#f0f2f6;--mag:#1b3150;--mag2:#122339;--rf:#c25a3f;--ok:#0f8a5f;--warn:#b5560b;--bad:#c4223f}
+/* above: fallback for browsers without light-dark() */
 :root{
   color-scheme:light dark;
   --bg:light-dark(#fbfaf7,#0b111b);

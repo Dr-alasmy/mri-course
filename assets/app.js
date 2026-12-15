@@ -253,7 +253,7 @@ function ring(pct, label) {
   return `<div class="mr"><svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="29" cy="29" r="${r}" fill="none" stroke="var(--rf)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${L * p / 100} ${L}"/></svg><span>${label}</span></div>`;
 }
 function instructorHTML() {
-  const b = C.bio;
+  const b = C.bio; if (!b) return '';
   return `
 <section class="band inst" id="instructor" aria-labelledby="inst-h">
   <div class="wrap">
@@ -312,7 +312,7 @@ function homeHTML() {
     <div>
       <h1>${esc(C.title)}</h1>
       <p class="lead">You are inside the scanner. Each white arrow is a hydrogen proton precessing around B0. Raise the field, pick a flip angle, then send an RF pulse and watch the magnetisation tip over and relax.</p>
-      <a class="who" href="#instructor"><img class="av" src="${C.bio.thumb}" alt="" width="56" height="56"><div><b>${esc(C.instructor)}</b><span>${esc(C.role)}</span></div></a>
+      <a class="who" href="#instructor">${C.bio ? `<img class="av" src="${C.bio.thumb}" alt="" width="56" height="56">` : ''}<div><b>${esc(C.instructor)}</b><span>${esc(C.role)}</span></div></a>
       <div class="cta"><a class="btn white" href="#modules">Start the modules</a><a class="btn ghost" href="#scan">My understanding scan</a></div>
     </div>
     <div class="bore">

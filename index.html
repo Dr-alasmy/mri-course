@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261215b">
 </head>
 <body>
 <header class="top">
@@ -25,9 +25,13 @@
 </header>
 <main id="view"><p class="wrap loading">Loading…</p></main>
 <footer class="foot"><div class="wrap" id="foot"></div></footer>
-<script src="data/content.js"></script>
-<script src="data/protocols.js"></script>
-<script src="data/lessons.js"></script>
-<script src="assets/app.js"></script>
+<script>
+window.addEventListener('error',function(e){var v=document.getElementById('view');if(v&&/Loading/.test(v.textContent))v.innerHTML='<p class="wrap" style="padding:40px 16px">The page could not start in this browser. Please refresh, or open the link in Safari or Chrome.</p>';});
+setTimeout(function(){var v=document.getElementById('view');if(v&&/Loading/.test(v.textContent)){try{if(sessionStorage.getItem('mri-rl'))return;sessionStorage.setItem('mri-rl','1')}catch(e){return}location.reload();}},8000);
+</script>
+<script src="data/content.js?v=20261215b"></script>
+<script src="data/protocols.js?v=20261215b"></script>
+<script src="data/lessons.js?v=20261215b"></script>
+<script src="assets/app.js?v=20261215b"></script>
 </body>
 </html>
