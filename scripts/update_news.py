@@ -110,6 +110,8 @@ def arxiv():
     return out
 
 # ---------- Google News RSS ----------
+# Most "MRI" headlines are athletes getting a scan: drop those.
+SPORT = re.compile(r"\b(ankle|knee|elbow|toe|hamstring|groin|calf|ACL|wrist|oblique|NFL|NBA|MLB|NHL|coach|quarterback|QB|season|game|match|playoff|undergo(es)?|scheduled|set for|results|week-to-week|day-to-day|sidelined|star|striker|pitcher|Commanders|Chiefs|Rams|Vikings|Eagles|Lakers|Yankees|Bears|Packers|Cowboys)\b|MRI on|to have (an )?MRI|after (an )?MRI|awaiting MRI|gets MRI|get an MRI|for MRI", re.I)
 def gnews(query, must=r"\bMRI\b|magnetic resonance", days=60, n=24, also=None):
     x = get("https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query + f" when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"}))
@@ -120,6 +122,7 @@ def gnews(query, must=r"\bMRI\b|magnetic resonance", days=60, n=24, also=None):
         if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
         if not re.search(must, t, re.I): continue
         if also and not re.search(also, t, re.I): continue
+        if SPORT.search(t): continue
         key = re.sub(r"\W+", "", t.lower())[:60]
         if key in seen: continue
         seen.add(key)
@@ -160,7 +163,7 @@ def main():
     def run(key, fn):
         try:
             v = fn()
-            if v: new[key] = v
+            if v is not None: new[key] = v
             print(key, "ok", len(v) if isinstance(v, list) else "")
         except Exception as e:
             print(key, "FAILED, keeping old:", e, file=sys.stderr)
@@ -169,7 +172,8 @@ def main():
     except Exception as e: print("research FAILED:", e, file=sys.stderr)
     run("advances", arxiv)
     run("news", lambda: gnews('MRI (scanner OR "new technology" OR breakthrough OR research OR approved OR FDA)'))
-    run("incidents", lambda: gnews('MRI (accident OR injured OR killed OR incident OR death OR "metal object" OR burn)', days=365, n=20,
+    run("incidents", lambda: gnews('("MRI machine" OR "MRI scanner" OR "MRI room" OR "MRI safety") (accident OR killed OR incident OR death OR "metal" OR burn OR pulled OR lawsuit)', days=365, n=20,
+        must=r"MRI (machine|scanner|room|suite|unit|magnet|safety)|magnet",
         also=r"accident|injur|kill|death|died|dies|incident|burn|metal|projectile|pulled|lawsuit|sue|fire|quench|oxygen|tank|gun|chair|safety"))
     run("safety", maude)
     new["updated"] = dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
