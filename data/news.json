@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T10:58Z",
+"updated": "2026-12-15T11:01Z",
 "research": [
 {
 "title": "Cine Cardiac Magnetic Resonance Feature Tracking for Left Ventricular Strain Assessment in Healthy Dogs: Reproducibility, Repeatability, and Effects of Slice Thickness",
@@ -1216,6 +1216,15 @@
 ]
 },
 {
+"title": "Breast cancer: MRI shows which patients can skip radiotherapy after surgery",
+"source": "healthcare-in-europe.com",
+"date": "2026-12-13",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5",
+"tags": [
+"Body"
+]
+},
+{
 "title": "Self-service MRI chair aims to ease hospital staff shortage",
 "source": "IO+",
 "date": "2026-12-11",
@@ -1223,29 +1232,11 @@
 "tags": []
 },
 {
-"title": "Beyond the gown: How modern clothing has complicated MRI safety",
-"source": "Pittsburgh Post-Gazette",
-"date": "2026-12-11",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5keVR1N3JtNXp6R2s2U3lEMEdlUnNnSFo4b1dpSUM0cmI2SUx3UmhJYlZHdXVTeDgwMHByMGZCMUxwaUN5Y0VlS3dnOEkzbzVnbjR4V0M5TFJDRG5yXzViZDFWc3phM29NeGwxZEdCdWZ1RVVNeWtiUDVNWWlMSjQ?oc=5",
-"tags": [
-"Safety"
-]
-},
-{
 "title": "Korea University Guro Hospital adds Siemens Healthineers’ 3T MRI to boost diagnostic capacity",
 "source": "Korea Biomedical Review",
 "date": "2026-12-10",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fQV9nblFsOXE2WE5EWkF0Zzk3U29NWjJ0UUxXR2JPQ2IxQ0IyeVc2Q0x3X2V4QzMwb1pCWmNrWXVDdUxOc0pIM2o3WWFBVldudzJJbmM3T3l2amp6UWttRTAyNWpWNUdpVVV1dm1B0gFyQVVfeXFMTkFKZFJleEx4Ukx0NkhLYUhUWWNfRzlIYS1sRWRVVVNqODlOQ0ZGV3A3TlQzcEhyWkMwbGpSbzJkemJhVks2LS1EaVJvVUEzRUJjcEZ4WVJpOEJIQWVnUFhQUzBOSElmYU1RaVhxM194SDVR?oc=5",
 "tags": []
-},
-{
-"title": "Preoperative MRI helps early breast cancer patients skip radiotherapy",
-"source": "News-Medical",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5",
-"tags": [
-"Body"
-]
 },
 {
 "title": "MRI Magnet and Scanner Arrive as Drew-led Government Advances Diagnostic Services at JNF General Hospital",
@@ -1262,15 +1253,6 @@
 "tags": [
 "AI",
 "Body"
-]
-},
-{
-"title": "Similar Efficacy, Safety Seen With Low-Dose Gadolinium MRI",
-"source": "Medscape",
-"date": "2026-12-08",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDZmZXF4YUVQRHRfM3NiQllQd29vRFZWbFVFVmZuN1B4MmtTSzk2RjdWWVlpT1M2RWs0bHN5ODN6WFY5cGZ2Z1AtVEJtYkd4eGxxdnM4RmpwdlFGQks4TVJVbUtZMmNuMFVoa012RC1jWDBlWkR6aklodEFhMVNYVWYyS01ZSWpBN3pGWDE2X3VNMW9yNjhwcEMxUDdaUWJnQlBnWQ?oc=5",
-"tags": [
-"Safety"
 ]
 },
 {
@@ -1345,16 +1327,6 @@
 ]
 },
 {
-"title": "Lancet Randomized Trial Finds AI-Guided Supplemental MRI Cuts Delayed Breast Cancer Detection",
-"source": "CASRAI",
-"date": "2026-12-02",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUzJnVW1sdXJIdVQ1VU1Ha0ViWTBSeVN4eklZcDhLN0pEYmtJUWM5b3B5TXBwVkYyemlWdWEzbkVHTmtZRkJuTGpDbElldEQ0TkJEMk85WHNYYzNWbmpzNHY4WlNkcm5zUXFzYkN0eWZINm84Y0swcUhMVWV0bUlacklualRtbGZqRHFvamM2VEdpQmRx?oc=5",
-"tags": [
-"AI",
-"Body"
-]
-},
-{
 "title": "Reveal Pharmaceuticals touts MRI contrast agent study",
 "source": "AuntMinnie",
 "date": "2026-12-01",
@@ -1369,6 +1341,33 @@
 "date": "2026-12-01",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Wd2xUNFFIa0ltOHlqdTBzc3JTakpTckRFaE5wRVQzcTFZOXNrS0lraFl0ZVhZY00zVTR5dm5ONFBKN21BdGpxWmw1SzBMMVVFazlwN19PdXFzcnRBRFB2Smp3TzRUdDNjUXYxOVlB0gFyQVVfeXFMTlNKUzlNWlF3NjFzX2dVY29UaHZlWHRPNzg4QXh5a09LS3Y5WGFER0k3aHFvTU40aHRFaGY5VThEZ0c2Wi1iTzc2eXlBOUNTdjUzcVdwdDAzLTB2NVNGQm0zdm1COXpoRm9wQmZNM01Qd0JR?oc=5",
 "tags": []
+},
+{
+"title": "Can AI Risk Prediction Optimize the Use of Supplemental MRI in Breast Cancer Screening?",
+"source": "Diagnostic Imaging",
+"date": "2026-12-01",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEhMRl9nT0RyNnUwT2tkbHhqQjh3NTNYY1dLM0tMQ3BlalFBdEhMNjRCNXU2bU9xVmpfUU56ZkhoOWtFZkdzOV9pdFlmbUNnejdBNFlQaEN3bWZJbXdrcldpdGd2SkVPd1YzSGo3bTF6SkNhSmFTVnN4TEZqNjcxM3JhaS02N0tYVlBNUk9kNDVoaVlkWHp2YXQyQ3BIZ0QzcFJiYW1rdWdjWnpuOUZzWVBB?oc=5",
+"tags": [
+"AI",
+"Body"
+]
+},
+{
+"title": "FDA clears 1st Siemens Healthineers MRI system designed for interventional radiology",
+"source": "Radiology Business",
+"date": "2026-11-30",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOENVV2w0NjhFYmI3Xzg5bW1fYjFRLUtxNXd2UmxYSG8wRXhGdG16ZGJ5X3JuVVNsS01hNWhvN0plVTNxS2lHX1psMFI2XzQtUjE0amNlRVh1cXlfaTBTODR3bU9FOTdOREVYRVcxYnJiWm5aaEw4WXd1dk5kVm9CVy03X1ZqZEtnUTh1NHV2RkZIRkFaMFVTcEJTR3FralNuOXdXaTZ1WnE3Qkd1YnU3aVRwSFdzWm9fS0h1dzJ1Wk5BdFdRTkZrczNja1pLQU10LTZmNFhoWmJjWEVwNjRNRldUVldjQ1NGSDVMelF6cw?oc=5",
+"tags": []
+},
+{
+"title": "GEHC's icometrix Seeks FDA Clearance for Expanded AI Brain MRI Tools",
+"source": "Yahoo Finance",
+"date": "2026-11-30",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTZoVjlCdmczMHNwQ0xYeUlIY3lCbWlUdm0ycFFYX3Ewa2dWemNmMk9obzgwVlJBUW9vcnlkQTFtc081U1AwbTVzdl9WUHZaMmtmb1RWZ0Zqc0w1UWNDWDRxUTU5dHNZOVpKbkZIcUpaSmtWODlfZVJkRkJsLWNiSmZ0dkNqeHZrTG45ZXlyNG1CQThlanNSSzhqSk4?oc=5",
+"tags": [
+"AI",
+"Neuro"
+]
 }
 ],
 "incidents": [
@@ -1423,6 +1422,15 @@
 "source": "Radiology Business",
 "date": "2026-07-27",
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSUp2VjlwRklZMEhKUEVuMjNhM2tLUHVZcGdRb3gzbFhFTDhtXzRuOHBHNGJwR3A3MUVJNE5HcUxQQzZiSG1WSEpTOHUzeHlwRHk2NkhsNnhBc0t3SW5SaF9lYjdlZXN3dnlmYkVheVVkR1hlLVlVUDNGQ1RISjJPRFhqMEpvT3FtYUJjZmFPQkZGVG1EdVhlb0RRRmU3bzVtODExNkdja1p4bVBqbF92Q2U4bjJVc19YN0dTTWNadmR2VUphY25feEJuWQ?oc=5",
+"tags": [
+"Safety"
+]
+},
+{
+"title": "Facts to Know About MRI Safety | Blogs | Permian Cardiology",
+"source": "Midland Health Midland, Texas",
+"date": "2026-07-21",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03MXBMZHJpUHIxTFNHc1ZIWWNCMnpFVHpLU1lpY2FFT3hhbWZQeVQxejJ2cmxvcjh5SDZTYmQtRWY5M0Z6TlhZM3Z0SFVLR3NUMjMxYWR1aWRLa1RENlpwcXlXdTAwVnFXWWc?oc=5",
 "tags": [
 "Safety"
 ]
@@ -1798,5 +1806,5 @@
 5
 ]
 ],
-"research_total": 400
+"research_total": 2734
 }
