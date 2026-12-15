@@ -3,7 +3,23 @@ window.COURSE = {
   title: "MRI: From Basics to Applications",
   subtitle: "Magnetic Resonance Imaging course for undergraduate students",
   instructor: "Dr. Abdullah Asiri",
-  role: "Consultant in Neuroimaging and MRI",
+  role: "Associate Professor of Neuroimaging and MRI",
+  bio: {
+    photo: "assets/instructor.jpg",
+    thumb: "assets/instructor-thumb.jpg",
+    summary: "An MRI scientist and educator whose research focuses on advanced imaging of the spinal cord after injury. He trained in MRI technology and neuroimaging research at The University of Queensland, Australia, one of the world's top 50 universities, and brings that research background into a course that teaches MRI the way it is used: from the physics of a single proton to the protocol on the scanner console.",
+    degrees: [
+      ["2018", "PhD", "Imaging of spinal cord injury", "The University of Queensland, Australia"],
+      ["2014", "MSc", "Magnetic resonance imaging technology", "The University of Queensland, Australia"],
+      ["2010", "BSc", "Diagnostic radiology", "King Khalid University, Abha"]
+    ],
+    honours: [
+      ["2016", "ISMRM Summa Cum Laude Merit Award", "International Society for Magnetic Resonance in Medicine, Singapore, for spinal cord imaging research"],
+      ["2018", "Three Minute Thesis (3MT) winner", "Centre for Advanced Imaging, The University of Queensland"]
+    ],
+    skills: ["Neuroimaging", "Spinal cord MRI", "MRI physics and technology", "Research design", "Certified trainer (TOT)", "Science communication", "Public speaking", "Strategic planning"],
+    scholar: "https://scholar.google.com/citations?user=Zoqn2TwAAAAJ&hl=en"
+  },
 
   lectures: [
     {

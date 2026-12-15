@@ -65,7 +65,7 @@ function drawPhantom(ctx, w, h, S, o = {}) {
   if (lab) {
     const L = [[.78, -.35, 'Fat'], [.74, .15, 'Bone'], [.64, .55, 'Grey matter'], [.35, -.4, 'White matter'], [.12, -.15, 'CSF']];
     ctx.save(); ctx.font = `${Math.round(13 * Math.min(devicePixelRatio || 1, 2))}px "Inter",sans-serif`;
-    ctx.strokeStyle = '#9fe6ff'; ctx.fillStyle = '#9fe6ff'; ctx.lineWidth = 1; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.strokeStyle = '#9fd6dc'; ctx.fillStyle = '#9fd6dc'; ctx.lineWidth = 1; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
     L.forEach(([x, y, t], i) => {
       const px = cx + x * R, py = cy + y * R, ty = h * (.18 + i * .16), tx = w * .8;
       ctx.beginPath(); ctx.arc(px, py, 2.5, 0, 7); ctx.fill();
@@ -182,9 +182,9 @@ function heroSpins(cv, ui) {
     const sigH = h * .2, cx = w / 2, cy = (h - sigH) / 2 + h * .01, R = Math.min(w * .46, (h - sigH) * .47);
     ctx.save();
     ctx.lineWidth = R * .16; ctx.strokeStyle = 'rgba(255,255,255,.95)'; ctx.beginPath(); ctx.arc(cx, cy, R * .94, 0, 7); ctx.stroke();
-    ctx.lineWidth = R * .02; ctx.strokeStyle = 'rgba(236,58,116,.9)'; ctx.beginPath(); ctx.arc(cx, cy, R * .84, 0, 7); ctx.stroke();
+    ctx.lineWidth = R * .02; ctx.strokeStyle = 'rgba(224,122,95,.9)'; ctx.beginPath(); ctx.arc(cx, cy, R * .84, 0, 7); ctx.stroke();
     const inner = ctx.createRadialGradient(cx, cy - R * .2, R * .1, cx, cy, R * .83);
-    inner.addColorStop(0, 'rgba(255,255,255,.14)'); inner.addColorStop(1, 'rgba(0,0,40,.35)');
+    inner.addColorStop(0, 'rgba(255,255,255,.14)'); inner.addColorStop(1, 'rgba(6,16,30,.35)');
     ctx.fillStyle = inner; ctx.beginPath(); ctx.arc(cx, cy, R * .83, 0, 7); ctx.fill();
     ctx.fillStyle = '#fff'; ctx.font = `600 ${13 * d}px "Sora",sans-serif`; ctx.textAlign = 'center';
     ctx.fillText('B0 ↑', cx, cy - R * .68);
@@ -214,16 +214,16 @@ function heroSpins(cv, ui) {
     ctx.save(); ctx.globalAlpha = .35; ctx.strokeStyle = '#fff'; ctx.setLineDash([4 * d, 5 * d]);
     ctx.beginPath(); ctx.ellipse(NX, NY, NL * .9, NL * .32, 0, 0, 7); ctx.stroke(); ctx.restore();
     const nx = NX + Mxy * Math.cos(net) * NL * .9, ny = NY - Mz * NL + Mxy * Math.sin(net) * NL * .32;
-    ctx.strokeStyle = '#ec3a74'; ctx.lineWidth = 5 * d; ctx.lineCap = 'round';
+    ctx.strokeStyle = '#e07a5f'; ctx.lineWidth = 5 * d; ctx.lineCap = 'round';
     ctx.beginPath(); ctx.moveTo(NX, NY); ctx.lineTo(nx, ny); ctx.stroke();
-    ctx.fillStyle = '#ec3a74'; ctx.beginPath(); ctx.arc(nx, ny, 7 * d, 0, 7); ctx.fill();
+    ctx.fillStyle = '#e07a5f'; ctx.beginPath(); ctx.arc(nx, ny, 7 * d, 0, 7); ctx.fill();
     ctx.fillStyle = '#fff'; ctx.font = `600 ${12 * d}px "Sora",sans-serif`; ctx.textAlign = 'center';
     ctx.fillText('M', nx, ny - 12 * d);
     const sig = st.t0 !== null ? Mxy * Math.cos(net) : 0;
     if (!reduce) { st.trace.push(sig); if (st.trace.length > 240) st.trace.shift(); }
     const y0 = h - sigH * .5;
     ctx.strokeStyle = 'rgba(255,255,255,.25)'; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(w * .04, y0); ctx.lineTo(w * .96, y0); ctx.stroke();
-    ctx.strokeStyle = '#9fe6ff'; ctx.lineWidth = 2 * d; ctx.beginPath();
+    ctx.strokeStyle = '#9fd6dc'; ctx.lineWidth = 2 * d; ctx.beginPath();
     st.trace.forEach((v, i) => { const x = w * .96 - (st.trace.length - 1 - i) * (w * .92 / 240), y = y0 - v * sigH * .42; i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
     ctx.stroke();
     ctx.fillStyle = 'rgba(255,255,255,.75)'; ctx.font = `${12 * d}px "Inter",sans-serif`; ctx.textAlign = 'left';
@@ -252,6 +252,55 @@ function ring(pct, label) {
   const r = 24, L = 2 * Math.PI * r, p = pct == null ? 0 : pct;
   return `<div class="mr"><svg viewBox="0 0 58 58" aria-hidden="true"><circle cx="29" cy="29" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="29" cy="29" r="${r}" fill="none" stroke="var(--rf)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${L * p / 100} ${L}"/></svg><span>${label}</span></div>`;
 }
+function instructorHTML() {
+  const b = C.bio;
+  return `
+<section class="band inst" id="instructor" aria-labelledby="inst-h">
+  <div class="wrap">
+    <figure class="mrframe" id="mrframe">
+      <div class="mrimg"><img src="${b.photo}" alt="Portrait of ${esc(C.instructor)}" width="800" height="923" loading="lazy"><div class="mrmask"></div><div class="mrline"></div></div>
+      <div class="ov tl">SE · T1W<br>TR 500 · TE 15</div>
+      <div class="ov tr">FACULTY<br>SLICE 01/01</div>
+      <div class="ov bl" id="mrpct">ACQ 100%</div>
+      <button class="ov br rescan" type="button" id="rescan">Rescan</button>
+    </figure>
+    <div class="bio">
+      <p class="eyebrow">Your instructor</p>
+      <h2 id="inst-h">${esc(C.instructor)}</h2>
+      <p class="role">${esc(C.role)}</p>
+      <p class="sum">${esc(b.summary)}</p>
+      <h3 class="bh">Qualifications</h3>
+      <ol class="degs">${b.degrees.map(d => `<li><span class="yr">${d[0]}</span><div><b>${esc(d[1])} · ${esc(d[2])}</b><span>${esc(d[3])}</span></div></li>`).join('')}</ol>
+      <h3 class="bh">Honours</h3>
+      <ul class="hons">${b.honours.map(h => `<li><span class="yr">${h[0]}</span><div><b>${esc(h[1])}</b><span>${esc(h[2])}</span></div></li>`).join('')}</ul>
+      <h3 class="bh">Expertise and skills</h3>
+      <div class="skills">${b.skills.map(k => `<span>${esc(k)}</span>`).join('')}</div>
+      <p class="sch"><a href="${b.scholar}" target="_blank" rel="noopener">Research publications on Google Scholar ↗</a></p>
+    </div>
+  </div>
+</section>`;
+}
+
+function mountInstructor() {
+  const f = $('#mrframe'); if (!f) return;
+  const pct = $('#mrpct');
+  let raf = 0;
+  const run = () => {
+    cancelAnimationFrame(raf);
+    if (reduce) { f.className = 'mrframe done'; return; }
+    f.className = 'mrframe scanning'; const t0 = performance.now(), D = 2600;
+    const step = now => {
+      const p = Math.min(1, (now - t0) / D);
+      f.style.setProperty('--p', p); pct.textContent = 'ACQ ' + Math.round(p * 100) + '%';
+      if (p < 1) raf = requestAnimationFrame(step); else f.className = 'mrframe done';
+    };
+    raf = requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); run(); } }, { threshold: .35 });
+  io.observe(f);
+  $('#rescan').onclick = run;
+}
+
 function homeHTML() {
   const L = C.lectures.map(l => {
     const m = mastery(l.n);
@@ -263,7 +312,7 @@ function homeHTML() {
     <div>
       <h1>${esc(C.title)}</h1>
       <p class="lead">You are inside the scanner. Each white arrow is a hydrogen proton precessing around B0. Raise the field, pick a flip angle, then send an RF pulse and watch the magnetisation tip over and relax.</p>
-      <div class="who"><div class="av">AA</div><div><b>${esc(C.instructor)}</b><span>${esc(C.role)}</span></div></div>
+      <a class="who" href="#instructor"><img class="av" src="${C.bio.thumb}" alt="" width="56" height="56"><div><b>${esc(C.instructor)}</b><span>${esc(C.role)}</span></div></a>
       <div class="cta"><a class="btn white" href="#modules">Start the modules</a><a class="btn ghost" href="#scan">My understanding scan</a></div>
     </div>
     <div class="bore">
@@ -284,6 +333,8 @@ function homeHTML() {
     <div><b>${P.length}</b><span>scan protocols on a scanner console</span></div>
   </div>
 </section>
+
+${instructorHTML()}
 
 <section class="band" id="modules">
   <div class="wrap">
@@ -331,7 +382,7 @@ function homeHTML() {
 let hero = null;
 function mountHome() {
   const ui = { mz: $('#mz'), mxy: $('#mxy') };
-  hero = heroSpins($('#spin'), ui);
+  hero = heroSpins($('#spin'), ui); mountInstructor();
   const upd = () => {
     const b = +$('#b0').value; hero.st.B0 = b;
     $('#b0v').textContent = `${b.toFixed(1)} T`; $('#lar').textContent = `${(42.58 * b).toFixed(1)} MHz`;
@@ -368,9 +419,9 @@ function curves(ctx, w, h, d, o) {
     ctx.stroke();
     const ve = o.f(t, o.mark); ctx.fillStyle = t.col; ctx.beginPath(); ctx.arc(X(o.mark), Y(ve), 4 * d, 0, 7); ctx.fill();
   });
-  ctx.strokeStyle = '#ec3a74'; ctx.lineWidth = 2 * d; ctx.setLineDash([5 * d, 4 * d]);
+  ctx.strokeStyle = '#e07a5f'; ctx.lineWidth = 2 * d; ctx.setLineDash([5 * d, 4 * d]);
   ctx.beginPath(); ctx.moveTo(X(o.mark), Y(o.neg ? -1 : 0)); ctx.lineTo(X(o.mark), Y(1)); ctx.stroke(); ctx.setLineDash([]);
-  ctx.fillStyle = '#ec3a74'; ctx.textAlign = 'center'; ctx.fillText(o.markLabel, X(o.mark), Y(1) - 6 * d);
+  ctx.fillStyle = '#e07a5f'; ctx.textAlign = 'center'; ctx.fillText(o.markLabel, X(o.mark), Y(1) - 6 * d);
 }
 const barsHTML = sig => { const m = Math.max(...Object.values(sig), .001); return Object.entries(TIS).map(([k, t]) => `<div><span>${t.name}</span><i style="width:${(sig[k] / m * 100).toFixed(1)}%;background:${t.col}"></i><em>${sig[k].toFixed(2)}</em></div>`).join(''); };
 
@@ -637,8 +688,8 @@ function protoMount(box, list) {
     box.innerHTML = `<div class="chips">${list.map((x, i) => `<button class="chip${i === cur ? ' rf' : ''}" data-p="${i}" style="border:0;cursor:pointer;font:inherit">${esc(x.name)}</button>`).join('')}</div>
     <div class="labgrid">
       <div class="screen" style="padding:16px;color:#cfe">
-        <div style="color:#9fe6ff;font:500 13px ui-monospace,monospace;margin-bottom:8px">${esc(p.name.toUpperCase())} PROTOCOL · ${p.seq.length} STEPS</div>
-        <div style="display:grid;gap:6px">${p.seq.map((q, i) => `<button data-s="${i}" style="all:unset;cursor:pointer;display:grid;grid-template-columns:2em 1fr auto;gap:8px;padding:9px 10px;border-radius:8px;background:${i === sel ? '#1438c8' : '#0d1226'};color:#e9ecf8"><span style="color:#9fe6ff">${i + 1}</span><span>${chal && q[4] ? 'Sequence ?' : esc(q[0])}</span><span style="font-size:13px;opacity:.85">${esc(q[1])}</span></button>`).join('')}</div>
+        <div style="color:#9fd6dc;font:500 13px ui-monospace,monospace;margin-bottom:8px">${esc(p.name.toUpperCase())} PROTOCOL · ${p.seq.length} STEPS</div>
+        <div style="display:grid;gap:6px">${p.seq.map((q, i) => `<button data-s="${i}" style="all:unset;cursor:pointer;display:grid;grid-template-columns:2em 1fr auto;gap:8px;padding:9px 10px;border-radius:8px;background:${i === sel ? '#2c4a72' : '#0d1226'};color:#e9ecf8"><span style="color:#9fd6dc">${i + 1}</span><span>${chal && q[4] ? 'Sequence ?' : esc(q[0])}</span><span style="font-size:13px;opacity:.85">${esc(q[1])}</span></button>`).join('')}</div>
       </div>
       <div class="ctl">
         <label style="display:flex;gap:10px;align-items:center;font-weight:600"><input type="checkbox" id="chal" ${chal ? 'checked' : ''} style="width:22px;height:22px;accent-color:var(--rf)"> Challenge mode: guess the weighting from the parameters</label>
@@ -879,7 +930,7 @@ function scanHTML() {
   C.lectures.forEach(l => { const r = all[l.n]; if (r && r.cats) { done++; r.cats.forEach(c => { if (c === 'm') M++; else if (c === 'x') X++; else if (c === 'l') Lc++; else G++; }); } });
   return `<section class="band scanbg"><div class="wrap">
     <div class="head"><div><h2>My understanding scan</h2><p class="mute" style="max-width:44em">Each slice is a module. The more you master, the brighter and sharper the slice. Misconceptions show up as red artefacts to clear. A dark slice has not been scanned yet.</p></div>
-      <div style="color:#9fe6ff;font:500 14px ui-monospace,monospace">SERIES: ${esc(C.title)} · ${done}/${C.lectures.length} slices</div></div>
+      <div style="color:#9fd6dc;font:500 14px ui-monospace,monospace">SERIES: ${esc(C.title)} · ${done}/${C.lectures.length} slices</div></div>
     <div class="slices">${C.lectures.map(l => { const m = mastery(l.n); return `<a class="slice" href="#module-${l.n}"><canvas data-n="${l.n}" aria-label="Module ${l.n} slice"></canvas><div class="lb"><span>SL ${l.n}</span><span>${m ? m.pct + '%' : '—'}</span></div><div class="tt">${esc(l.short)}</div></a>`; }).join('')}</div>
     <div class="legend"><span><i style="background:#0f8a5f"></i>Mastery ${M}</span><span><i style="background:#b5560b"></i>Fragile ${Lc}</span><span><i style="background:#c4223f"></i>Misconception ${X}</span><span><i style="background:#5d6587"></i>Known gap ${G}</span></div>
     <div class="cta" style="margin-top:22px"><button class="btn ghost" id="reset">Clear all results</button><span id="rconf"></span></div>
@@ -895,7 +946,7 @@ function drawSlices() {
     for (let i = 0; i < w * h / 60; i++) { ctx.fillStyle = `rgba(255,255,255,${Math.random() * noise})`; ctx.fillRect(Math.random() * w, Math.random() * h, 1.5, 1.5); }
     if (m && m.mis) for (let i = 0; i < m.mis; i++) {
       const a = i * 2.4 + +cv.dataset.n, r = geo.R * .45;
-      ctx.fillStyle = 'rgba(236,58,116,.9)'; ell(ctx, geo.cx + Math.cos(a) * r * .8, geo.cy + Math.sin(a) * r, geo.R * .09, geo.R * .07); ctx.fill();
+      ctx.fillStyle = 'rgba(224,122,95,.9)'; ell(ctx, geo.cx + Math.cos(a) * r * .8, geo.cy + Math.sin(a) * r, geo.R * .09, geo.R * .07); ctx.fill();
     }
   });
 }
