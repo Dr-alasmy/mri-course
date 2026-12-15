@@ -61,8 +61,9 @@ def pubmed():
     q = ('("magnetic resonance imaging"[Title/Abstract] OR MRI[Title]) AND hasabstract '
          'AND ("last 30 days"[dp]) AND (journal article[pt]) NOT (case reports[pt])')
     base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-    ids = json.loads(get(base + "esearch.fcgi?" + urllib.parse.urlencode(
-        {"db": "pubmed", "term": q, "retmax": 400, "sort": "pub_date", "retmode": "json"})))["esearchresult"]["idlist"]
+    es = json.loads(get(base + "esearch.fcgi?" + urllib.parse.urlencode(
+        {"db": "pubmed", "term": q, "retmax": 400, "sort": "pub_date", "retmode": "json"})))["esearchresult"]
+    total, ids = int(es.get("count", 0)), es["idlist"]
     items, allt = [], []
     for k in range(0, len(ids), 200):
         time.sleep(0.5)
@@ -89,7 +90,7 @@ def pubmed():
     for t in allt:
         for n in tags(t): counts[n] = counts.get(n, 0) + 1
     trends = sorted(counts.items(), key=lambda kv: -kv[1])
-    return items, trends, len(ids)
+    return items, trends, total or len(ids)
 
 # ---------- arXiv: technical advances ----------
 def arxiv():

@@ -400,7 +400,7 @@ function mountPulse(tab) {
   };
   const trend = () => {
     const T = (NEWS.trends || []).slice(0, 8), mx = Math.max(1, ...T.map(t => t[1]));
-    $('#trend').innerHTML = T.length ? `<h2>What MRI research is about this month</h2><p class="mute">Share of ${NEWS.research_total || ''} new papers by topic. Tap a bar to see those papers.</p>
+    $('#trend').innerHTML = T.length ? `<h2>What MRI research is about this month</h2><p class="mute">Topics across a sample of the newest ${NEWS.research_total ? NEWS.research_total.toLocaleString('en') + ' ' : ''}papers. Tap a bar to see those papers.</p>
       <div class="tbars">${T.map(([t, n]) => `<button type="button" data-t="${esc(t)}"><span class="tl">${esc(t)}</span><span class="tb"><i style="width:${(n / mx * 100).toFixed(1)}%"></i></span><span class="tn">${n}</span></button>`).join('')}</div>` : '';
   };
   getNews().then(() => {
