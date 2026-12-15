@@ -45,6 +45,18 @@ def clean(s):
     return re.sub(r"\s+", " ", s).strip()
 
 # ---------- PubMed: newest MRI research ----------
+MON = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+def pdate(r):
+    """Online (epub) date when there is one, else print date; never in the future."""
+    for k in ("epubdate", "pubdate"):
+        p = (r.get(k) or "").split()
+        try:
+            y = int(p[0]); m = MON.get(p[1][:3], 1) if len(p) > 1 else 1; d = int(p[2]) if len(p) > 2 and p[2].isdigit() else 1
+            x = dt.date(y, m, d)
+            return min(x, TODAY).isoformat()
+        except Exception:
+            continue
+    return ""
 def pubmed():
     q = ('("magnetic resonance imaging"[Title/Abstract] OR MRI[Title]) AND hasabstract '
          'AND ("last 30 days"[dp]) AND (journal article[pt]) NOT (case reports[pt])')
@@ -63,7 +75,7 @@ def pubmed():
             allt.append(t)
             doi = next((a["value"] for a in r.get("articleids", []) if a.get("idtype") == "doi"), "")
             items.append({"title": t, "source": r.get("fulljournalname") or r.get("source", ""),
-                          "date": r.get("sortpubdate", "")[:10].replace("/", "-"),
+                          "date": pdate(r),
                           "url": f"https://pubmed.ncbi.nlm.nih.gov/{i}/", "doi": doi,
                           "authors": ", ".join(a["name"] for a in r.get("authors", [])[:3]) + (" et al." if len(r.get("authors", [])) > 3 else ""),
                           "tags": tags(t)})
@@ -98,7 +110,7 @@ def arxiv():
     return out
 
 # ---------- Google News RSS ----------
-def gnews(query, must=r"\bMRI\b|magnetic resonance", days=60, n=24):
+def gnews(query, must=r"\bMRI\b|magnetic resonance", days=60, n=24, also=None):
     x = get("https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query + f" when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"}))
     out, seen = [], set()
@@ -107,6 +119,7 @@ def gnews(query, must=r"\bMRI\b|magnetic resonance", days=60, n=24):
         src = clean(it.findtext("source", ""))
         if src and t.endswith(" - " + src): t = t[: -len(src) - 3]
         if not re.search(must, t, re.I): continue
+        if also and not re.search(also, t, re.I): continue
         key = re.sub(r"\W+", "", t.lower())[:60]
         if key in seen: continue
         seen.add(key)
@@ -156,7 +169,8 @@ def main():
     except Exception as e: print("research FAILED:", e, file=sys.stderr)
     run("advances", arxiv)
     run("news", lambda: gnews('MRI (scanner OR "new technology" OR breakthrough OR research OR approved OR FDA)'))
-    run("incidents", lambda: gnews('MRI (accident OR injured OR killed OR incident OR death OR "metal object" OR burn)', days=365, n=20))
+    run("incidents", lambda: gnews('MRI (accident OR injured OR killed OR incident OR death OR "metal object" OR burn)', days=365, n=20,
+        also=r"accident|injur|kill|death|died|dies|incident|burn|metal|projectile|pulled|lawsuit|sue|fire|quench|oxygen|tank|gun|chair|safety"))
     run("safety", maude)
     new["updated"] = dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
     json.dump(new, open(OUT, "w"), ensure_ascii=False, indent=0)
