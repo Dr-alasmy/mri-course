@@ -21,6 +21,13 @@ window.COURSE = {
     scholar: "https://scholar.google.com/citations?user=Zoqn2TwAAAAJ&hl=en"
   },
 
+  events: [
+    { name: "ECR 2027 · European Congress of Radiology", city: "Vienna, Austria", start: "2027-03-03", end: "2027-03-07", url: "https://myesr.org/congress/", note: "Europe's largest radiology meeting, with a full MRI track." },
+    { name: "ISMRM & ISMRT Annual Meeting 2027", city: "Vancouver, Canada", start: "2027-05-08", end: "2027-05-13", url: "https://www.ismrm.org/27m/", note: "The main yearly meeting for MR physics, methods and clinical MRI, with a parallel programme for radiographers and technologists." },
+    { name: "ESMRMB 2027 · 43rd Annual Scientific Meeting", city: "Florence, Italy", start: "2027-10-13", end: "2027-10-16", url: "https://www.esmrmb.org/congress/upcoming-congress/", note: "European Society for Magnetic Resonance in Medicine and Biology." },
+    { name: "RSNA 2027 Annual Meeting", city: "Chicago, USA", start: "2027-11-14", end: "2027-11-18", url: "https://www.rsna.org/annual-meeting", note: "Radiological Society of North America; vendors often show new scanners here." }
+  ],
+
   lectures: [
     {
       n: 1, title: "MRI basics and background", short: "Basics",

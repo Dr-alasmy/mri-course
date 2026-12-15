@@ -301,6 +301,120 @@ function mountInstructor() {
   $('#rescan').onclick = run;
 }
 
+/* ============ MRI Pulse: news, research, advances, safety, events ============ */
+let NEWS = null, newsP = null;
+const getNews = () => newsP || (newsP = fetch('data/news.json?d=' + new Date().toISOString().slice(0, 13), { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (NEWS = j)));
+const fmtD = d => { if (!d) return ''; const x = new Date(d + 'T00:00:00'); return isNaN(x) ? d : x.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); };
+const daysTo = d => Math.ceil((new Date(d + 'T00:00:00') - new Date()) / 864e5);
+const upcoming = () => (C.events || []).filter(e => daysTo(e.end) >= 0).sort((a, b) => a.start.localeCompare(b.start));
+const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+const ecg = `<svg class="ecg" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 H170 l10 -4 l8 4 H220 l6 10 l10 -38 l10 46 l8 -18 H300 l14 -8 l14 8 H600"/></svg>`;
+const TABS = [
+  ['research', 'Latest research', 'New peer-reviewed MRI papers indexed in PubMed in the last 30 days.'],
+  ['advances', 'Technical advances', 'Fresh preprints on MRI methods: reconstruction, AI, new sequences and hardware (arXiv).'],
+  ['news', 'News', 'MRI in the news: new scanners, approvals and breakthroughs.'],
+  ['safety', 'Incidents & safety', 'Accidents reported in the news, plus device reports filed with the US FDA. Read them as lessons for Module 9.'],
+  ['events', 'Events', 'Upcoming MRI and radiology meetings.']
+];
+
+function pulseHomeHTML() {
+  const ev = upcoming()[0];
+  return `
+<section class="band pulsehome" id="pulse-home" aria-labelledby="ph-h">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Live from the field</p><h2 id="ph-h">MRI Pulse</h2></div><p class="mute">New research, technical advances, news, safety incidents and events. The feed refreshes itself every day.</p></div>
+    <div class="phgrid">
+      <a class="phstat" href="#pulse"><b id="ph-n">…</b><span>new MRI papers in the last 30 days</span></a>
+      <a class="phstat" href="#pulse-advances"><b id="ph-a">…</b><span>new methods preprints</span></a>
+      ${ev ? `<a class="phstat" href="#pulse-events"><b>${Math.max(0, daysTo(ev.start))}<small> days</small></b><span>to ${esc(ev.name.split(' · ')[0])}, ${esc(ev.city)}</span></a>` : ''}
+    </div>
+    <div class="ticker" aria-label="Latest headlines"><div class="tk" id="tk"><span class="mute">Loading the latest headlines…</span></div></div>
+    <a class="btn rf" href="#pulse">Open MRI Pulse</a>
+  </div>
+</section>`;
+}
+function mountPulseHome() {
+  if (!$('#tk')) return;
+  getNews().then(n => {
+    const r = n.research || [], a = n.advances || [];
+    $('#ph-n').textContent = n.research_total || r.length || '–';
+    $('#ph-a').textContent = a.length || '–';
+    const mix = [];
+    for (let i = 0; i < 6; i++) [['Research', r[i]], ['Advance', a[i]], ['News', (n.news || [])[i]]].forEach(([k, x]) => x && mix.push([k, x]));
+    if (!mix.length) { $('#tk').innerHTML = `<span class="mute">The first daily refresh is on its way. Meanwhile, see upcoming events in MRI Pulse.</span>`; return; }
+    const row = mix.map(([k, x]) => `<a href="${esc(x.url)}" target="_blank" rel="noopener"><i>${k}</i>${esc(x.title)}</a>`).join('');
+    $('#tk').innerHTML = row + (reduce ? '' : row);
+    if (!reduce) $('#tk').classList.add('run');
+  });
+}
+
+function pulseHTML(tab) {
+  return `
+<section class="pulsehero">
+  <div class="wrap">
+    <p class="crumb"><a href="#home">Home</a> / MRI Pulse</p>
+    <h1>MRI Pulse</h1>
+    <p class="lead">What is happening in MRI right now: research, new techniques, news, safety lessons and the meetings where it all gets presented.</p>
+    ${ecg}
+    <p class="small" id="pl-upd">Loading the feed…</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <div class="trend" id="trend"></div>
+    <div class="ptabs" role="tablist">${TABS.map(([k, t]) => `<button role="tab" type="button" data-k="${k}" aria-selected="${k === tab}">${t}<span class="ct" id="ct-${k}"></span></button>`).join('')}</div>
+    <div class="pbar"><p class="mute" id="pdesc"></p><input id="pq" type="search" placeholder="Filter by word, e.g. stroke, 7T, deep learning" aria-label="Filter items"></div>
+    <div class="chips" id="pchips"></div>
+    <div id="plist" class="plist" aria-live="polite"></div>
+  </div>
+</section>`;
+}
+function mountPulse(tab) {
+  let cur = tab, tag = '', q = '';
+  const card = (x, k) => `<article class="pcard${k === 'safety' && x.cat ? ' sf' : ''}">
+    <div class="pm"><span>${fmtD(x.date)}</span><span>${esc(x.source || '')}</span></div>
+    <h3>${ext(x.url, esc(x.title))}</h3>
+    ${x.authors ? `<p class="au">${esc(x.authors)}</p>` : ''}
+    ${x.summary ? `<details><summary>Abstract</summary><p>${esc(x.summary)}</p></details>` : ''}
+    ${(x.tags || []).length || x.cat ? `<div class="tg2">${x.cat ? `<span class="c">${esc(x.cat)}</span>` : ''}${(x.tags || []).map(t => `<button type="button" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>` : ''}
+  </article>`;
+  const evHTML = () => {
+    const ev = upcoming();
+    return `<ol class="evs">${ev.map(e => { const d = daysTo(e.start); return `<li><div class="cd"><b>${d > 0 ? d : 'Now'}</b><span>${d > 0 ? 'days to go' : 'on now'}</span></div><div><h3>${ext(e.url, esc(e.name))}</h3><p class="pm"><span>${fmtD(e.start)} – ${fmtD(e.end)}</span><span>${esc(e.city)}</span></p><p>${esc(e.note)}</p></div></li>`; }).join('')}</ol>`;
+  };
+  const items = k => k === 'safety' ? [...(NEWS.incidents || []).map(x => ({ ...x, cat: x.cat || 'In the news' })), ...(NEWS.safety || [])] : (NEWS[k] || []);
+  const draw = () => {
+    $$('.ptabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.k === cur));
+    const sb = $('.ptabs [aria-selected=true]'); if (sb) sb.parentNode.scrollLeft = sb.offsetLeft - 8;
+    $('#pdesc').textContent = TABS.find(t => t[0] === cur)[2];
+    $('#pq').hidden = cur === 'events';
+    if (cur === 'events') { $('#pchips').innerHTML = ''; $('#plist').innerHTML = evHTML(); return; }
+    let L = items(cur);
+    const tg = {}; L.forEach(x => (x.tags || []).concat(x.cat ? [x.cat] : []).forEach(t => tg[t] = (tg[t] || 0) + 1));
+    $('#pchips').innerHTML = Object.keys(tg).length ? `<button type="button" data-t="" aria-pressed="${!tag}">All</button>` + Object.entries(tg).sort((a, b) => b[1] - a[1]).map(([t, n]) => `<button type="button" data-t="${esc(t)}" aria-pressed="${t === tag}">${esc(t)} <small>${n}</small></button>`).join('') : '';
+    if (tag) L = L.filter(x => (x.tags || []).includes(tag) || x.cat === tag);
+    if (q) { const rx = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'); L = L.filter(x => rx.test(x.title + ' ' + (x.summary || '') + ' ' + (x.source || ''))); }
+    $('#plist').innerHTML = L.length ? (cur === 'safety' ? `<p class="call warn" style="margin:0 0 14px">FDA MAUDE entries are unverified reports sent by manufacturers, hospitals and patients. They show what can go wrong, not how often. News items link to the original outlet.</p>` : '') + L.map(x => card(x, cur)).join('')
+      : `<p class="mute">${items(cur).length ? 'Nothing matches this filter.' : 'This part of the feed fills at the next daily refresh.'}</p>`;
+  };
+  const trend = () => {
+    const T = (NEWS.trends || []).slice(0, 8), mx = Math.max(1, ...T.map(t => t[1]));
+    $('#trend').innerHTML = T.length ? `<h2>What MRI research is about this month</h2><p class="mute">Share of ${NEWS.research_total || ''} new papers by topic. Tap a bar to see those papers.</p>
+      <div class="tbars">${T.map(([t, n]) => `<button type="button" data-t="${esc(t)}"><span class="tl">${esc(t)}</span><span class="tb"><i style="width:${(n / mx * 100).toFixed(1)}%"></i></span><span class="tn">${n}</span></button>`).join('')}</div>` : '';
+  };
+  getNews().then(() => {
+    $('#pl-upd').textContent = NEWS.updated ? `Updated ${fmtD(NEWS.updated.slice(0, 10))} · refreshes automatically every day` : 'The automatic daily refresh is being set up. Events are already live.';
+    TABS.forEach(([k]) => { const n = k === 'events' ? upcoming().length : items(k).length; $('#ct-' + k).textContent = n ? n : ''; });
+    trend(); draw();
+  });
+  $('.ptabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cur = b.dataset.k; tag = ''; history.replaceState(null, '', '#pulse' + (cur === 'research' ? '' : '-' + cur)); draw(); });
+  $('#pchips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tag = b.dataset.t; draw(); });
+  $('#plist').addEventListener('click', e => { const b = e.target.closest('.tg2 button'); if (!b) return; tag = b.dataset.t; draw(); });
+  $('#trend').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cur = 'research'; tag = b.dataset.t; draw(); $('.ptabs').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); });
+  $('#pq').addEventListener('input', e => { q = e.target.value.trim(); draw(); });
+}
+
 function homeHTML() {
   const L = C.lectures.map(l => {
     const m = mastery(l.n);
@@ -335,6 +449,7 @@ function homeHTML() {
 </section>
 
 ${instructorHTML()}
+${pulseHomeHTML()}
 
 <section class="band" id="modules">
   <div class="wrap">
@@ -382,7 +497,7 @@ ${instructorHTML()}
 let hero = null;
 function mountHome() {
   const ui = { mz: $('#mz'), mxy: $('#mxy') };
-  hero = heroSpins($('#spin'), ui); mountInstructor();
+  hero = heroSpins($('#spin'), ui); mountInstructor(); mountPulseHome();
   const upd = () => {
     const b = +$('#b0').value; hero.st.B0 = b;
     $('#b0v').textContent = `${b.toFixed(1)} T`; $('#lar').textContent = `${(42.58 * b).toFixed(1)} MHz`;
@@ -970,6 +1085,14 @@ function route() {
     $$('.toc a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.to); t && t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }));
     $('.top nav a[href="#modules"]').setAttribute('aria-current', 'page');
     document.title = `Module ${l.n}: ${l.title} · ${C.title}`;
+    return;
+  }
+  const pm = hsh.match(/^pulse(?:-(\w+))?$/);
+  if (pm) {
+    const tab = TABS.some(t => t[0] === pm[1]) ? pm[1] : 'research';
+    view.innerHTML = pulseHTML(tab); scrollTo(0, 0); mountPulse(tab);
+    $('.top nav a[href="#pulse"]').setAttribute('aria-current', 'page');
+    document.title = `MRI Pulse · ${C.title}`;
     return;
   }
   if (hsh === 'scan') {
