@@ -1,327 +1,10 @@
 {
-"updated": "2026-12-15T10:55Z",
+"updated": "2026-12-15T10:57Z",
 "research": [
-{
-"title": "HSMD: A Hilbert-scanning mamba dense network for 3D MRI reconstruction",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42998701/",
-"doi": "10.1016/j.mri.2026.110839",
-"authors": "Liu Z, Chi J, Yang J et al.",
-"tags": [
-"Fast imaging"
-]
-},
-{
-"title": "Deep learning-derived functional MRI connectivity maps of cervical spinal cord segments during hand grasping",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42998699/",
-"doi": "10.1016/j.mri.2026.110840",
-"authors": "Khan D, Rehman HZU, Jadoon K",
-"tags": [
-"AI",
-"Neuro"
-]
-},
-{
-"title": "Enhancing the Motion Robustness of Breath-Held 3D T1-Weighted Abdominal MRI Using a Cartesian Acquisition With Spiral Profile Ordering",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42983074/",
-"doi": "10.1002/mrm.70641",
-"authors": "Scudeletti A, Stelter J, Weiss K et al.",
-"tags": [
-"Body"
-]
-},
-{
-"title": "Correlation between the IVIM-MRI based tissue perfusion parameters and blood flow index measured by diffuse correlation spectroscopy",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42982246/",
-"doi": "10.1016/j.mri.2026.110838",
-"authors": "Mogharari N, Lipinski K, Wojtkiewcz S et al.",
-"tags": [
-"Spectroscopy"
-]
-},
-{
-"title": "Deep-Reorder: Refined Motion Correction for 3D Brain MRI via Iterative Data Regrouping",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42979709/",
-"doi": "10.1002/mrm.70634",
-"authors": "Beljaards L, van Osch MJP, Nagtegaal M et al.",
-"tags": [
-"Neuro"
-]
-},
-{
-"title": "Measurement-derived residual-risk verification through four-way k-space partitioning in self-supervised accelerated brain MRI",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42971516/",
-"doi": "10.1016/j.mri.2026.110834",
-"authors": "Osei RS, Osei F, Ampadu SO",
-"tags": [
-"Fast imaging",
-"Neuro"
-]
-},
-{
-"title": "Quantitative characterization of spatial frequency-dependent effects of conjugate gradient reconstruction in relation to k-space fill ratio in non-contrast-enhanced ultra-short echo time brain magnetic resonance angiography",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42971515/",
-"doi": "10.1016/j.mri.2026.110836",
-"authors": "Harada S, Takatsu Y, Murayama K et al.",
-"tags": [
-"Fast imaging",
-"Neuro",
-"Quantitative"
-]
-},
-{
-"title": "Diffusion tensor imaging and structural MRI reveal early microstructural injury and progressive atrophy of the olfactory bulb in type 1 diabetic rats",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42971514/",
-"doi": "10.1016/j.mri.2026.110837",
-"authors": "Gao L, Huang M, Chen J et al.",
-"tags": [
-"Diffusion"
-]
-},
-{
-"title": "Retraining-free multi-task MR image restoration using a pretrained diffusion model with Bayesian optimization",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42971513/",
-"doi": "10.1016/j.mri.2026.110833",
-"authors": "Fujita N, Terada Y",
-"tags": [
-"AI",
-"Diffusion"
-]
-},
-{
-"title": "Design of a power independent of number of slices presaturated ultrashort echo time sequence for accelerated short-T(2) imaging",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42962832/",
-"doi": "10.1016/j.mri.2026.110831",
-"authors": "Reich JA, MacMillan EL, Feldman RE",
-"tags": [
-"Fast imaging"
-]
-},
-{
-"title": "Fast Multiparametric ASL MRI via Multi-Dimensional Acceleration and Subspace Reconstruction",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42946684/",
-"doi": "10.1002/mrm.70642",
-"authors": "Hassanpour Golagani E, Li Y, Liang X et al.",
-"tags": [
-"Fast imaging"
-]
-},
-{
-"title": "GlioVision: A multimodal MRI framework for non-invasive prediction of glioma molecular biomarkers",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42946104/",
-"doi": "10.1016/j.mri.2026.110829",
-"authors": "Nazir A, Cheema MN, Hsu YC et al.",
-"tags": [
-"Neuro"
-]
-},
-{
-"title": "The b-Value Dependence for Higher-Degree Spherical Harmonic Powers of the Diffusion MRI Signal Follows Stick Model Predictions in White Matter",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42928508/",
-"doi": "10.1002/mrm.70630",
-"authors": "Moss HG, Jensen JH, Benitez A",
-"tags": [
-"Diffusion"
-]
-},
-{
-"title": "Association of whole-body Dixon MRI-derived abnormal bone marrow volume with prognosis in newly diagnosed multiple myeloma",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42925901/",
-"doi": "10.1016/j.mri.2026.110827",
-"authors": "Huang S, Zhou J, Wang Q et al.",
-"tags": [
-"MSK"
-]
-},
-{
-"title": "Denoising of multi b-value diffusion-weighted MR imaging using an improved non-local means filter",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42925900/",
-"doi": "10.1016/j.mri.2026.110828",
-"authors": "Lin YC, Liu CK, Huang HM",
-"tags": [
-"Diffusion"
-]
-},
-{
-"title": "Weakly Convex Ridge Regularization for 3D Non-Cartesian MRI Reconstruction",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42921960/",
-"doi": "10.1002/mrm.70632",
-"authors": "Wache GS, G R C, Tanabene A et al.",
-"tags": [
-"Fast imaging"
-]
-},
-{
-"title": "HARP: HARmonizing In-Vivo Single-Shell Diffusion MRI Using Phantom-Only Training",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42920395/",
-"doi": "10.1002/mrm.70640",
-"authors": "Jeong H, Liu Q, Keenan KE et al.",
-"tags": [
-"Diffusion"
-]
-},
-{
-"title": "A deep learning radiomics model based on multiparametric MRI for predicting the efficacy of neoadjuvant chemotherapy in axillary lymph nodes of breast cancer",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42906870/",
-"doi": "10.1016/j.mri.2026.110823",
-"authors": "Liu M, Li R, Chen A et al.",
-"tags": [
-"AI",
-"Body"
-]
-},
-{
-"title": "Assessment of RF-Induced Heating of Stainless-Steel Sternal Wires at 7 T MRI",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42904586/",
-"doi": "10.1002/mrm.70638",
-"authors": "Kikken MWI, Osman L, Mokhles MM et al.",
-"tags": [
-"Ultra-high field",
-"Safety"
-]
-},
-{
-"title": "Whole-Ventricle Cardiac Cine MRI in a Single Breath-Hold With Slice- and Time-Dependent Deep Image Prior at 0.55T",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42904564/",
-"doi": "10.1002/mrm.70635",
-"authors": "de la Sotta R, Catalán T, Rivera C et al.",
-"tags": [
-"Low field",
-"Cardiac"
-]
-},
-{
-"title": "Determining the turbulent energy spectrum tensor using multidimensional diffusion MRI",
-"source": "Magnetic resonance imaging",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42893729/",
-"doi": "10.1016/j.mri.2026.110816",
-"authors": "Clarke D, Topgaard D",
-"tags": [
-"Diffusion"
-]
-},
-{
-"title": "Inertial Navigation Assisted Motion Correction for Brain MRI",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42892702/",
-"doi": "10.1002/mrm.70626",
-"authors": "Arslan MT, Calakli F, Auger J et al.",
-"tags": [
-"Neuro"
-]
-},
-{
-"title": "Rotating Frame Spin-Lock Cardiac MRI Method at 9.4 T Can Characterize Diffuse Fibrosis in Progressing Hypertensive Heart Disease in Mice",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42870543/",
-"doi": "10.1002/mrm.70636",
-"authors": "Kiviluoto R, Törmä D, Tawfek A et al.",
-"tags": [
-"Ultra-high field",
-"Cardiac"
-]
-},
-{
-"title": "Prandial Effects on Intravoxel Incoherent Motion Quantification in the Liver",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42864725/",
-"doi": "10.1002/mrm.70623",
-"authors": "Simchick G, Shamim AMKM, Anagnostopoulos A et al.",
-"tags": [
-"Body"
-]
-},
-{
-"title": "An Adaptive Metasurface for Adjustable Magnetic Resonance Imaging Enhancement at 3 T and 7 T: A Feasibility Study",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42823856/",
-"doi": "10.1002/mrm.70618",
-"authors": "Jacobs PS, Narvekar P, Wilson NE et al.",
-"tags": [
-"Ultra-high field"
-]
-},
-{
-"title": "Longitudinal Dynamic MRI Through Multisession Joint Reconstruction Incorporating Patient-Specific Prior Image Information",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42817143/",
-"doi": "10.1002/mrm.70611",
-"authors": "Chen J, Chandarana H, Sodickson DK et al.",
-"tags": [
-"Fast imaging"
-]
-},
-{
-"title": "Whole-Brain Cerebral Microvascular Pulsatility Imaging Using Dynamic pCASL MRI With Segmented Stack-of-Stars Golden-Angle Radial Acquisition",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42817076/",
-"doi": "10.1002/mrm.70614",
-"authors": "Zhao T, Tang J, He Y et al.",
-"tags": [
-"Neuro"
-]
-},
-{
-"title": "Strain Rate Angle Distribution as an Indicator of Post-Infarct Myocardial Remodeling: Proof-of-Concept of a Novel Application of the MRI Derived Strain Rate Tensor Field",
-"source": "Magnetic resonance in medicine",
-"date": "2027-02-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42786731/",
-"doi": "10.1002/mrm.70607",
-"authors": "Totland L, Bendiksen BA, Nordén ES et al.",
-"tags": [
-"Cardiac"
-]
-},
 {
 "title": "Cine Cardiac Magnetic Resonance Feature Tracking for Left Ventricular Strain Assessment in Healthy Dogs: Reproducibility, Repeatability, and Effects of Slice Thickness",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161246/",
 "doi": "10.1111/vru.70291",
 "authors": "Lee SK, Lee HW, Jin W et al.",
@@ -332,7 +15,7 @@
 {
 "title": "Routine Urinalysis Assessment After Recent MRI Using a Gadolinium-Based Contrast Agent: A Prospective Paired Study in 30 Dogs Without Advanced Kidney Disease",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161241/",
 "doi": "10.1111/vru.70290",
 "authors": "Bellon R, Fritz J, Rannou B et al.",
@@ -344,7 +27,7 @@
 {
 "title": "Spinal Cord Tissue Motion Assessed by Phase-Contrast MRI: Pilot Study in Six Healthy Beagle Dogs",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161234/",
 "doi": "10.1111/vru.70288",
 "authors": "Petermann CR, Balédent O, Liu P et al.",
@@ -355,7 +38,7 @@
 {
 "title": "A Fully Open-Source Framework for Streaming and Cloud-Processing of Low-Field MRI Data",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43160320/",
 "doi": "10.1002/nbm.70464",
 "authors": "Guallart-Naval T, Stairs J, Algarín JM et al.",
@@ -366,7 +49,7 @@
 {
 "title": "Keyhole-Accelerated Free-Breathing CEST MRI of the Mouse Liver Detects Hepatic Creatine Depletion and Lipid Accumulation Due to Fasting",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43154615/",
 "doi": "10.1002/nbm.70465",
 "authors": "Ahasan Z, Condo S, Laney V et al.",
@@ -379,7 +62,7 @@
 {
 "title": "Motion Robust Parallel Transmission Excitation Pulse Design for Ultra-High Field MRI",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43152207/",
 "doi": "10.1002/nbm.70444",
 "authors": "Kopanoglu E, Watkins L, Plumley A et al.",
@@ -390,7 +73,7 @@
 {
 "title": "Boundary-Railing of Conventional NLLS Fits as an Assumption-Free Pseudo-Diffusion Identifiability Diagnostic in IVIM MRI: Quantifying Bound-Pinned Pseudo-Diffusion Failure Modes Across Open Human-Abdominal Diffusion MRI Cohorts",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43134075/",
 "doi": "10.1002/nbm.70467",
 "authors": "Karlin A",
@@ -402,7 +85,7 @@
 {
 "title": "Improved Precision of High b-Value In Vivo Cardiac Diffusion Tensor Imaging on a Commercial Ultrahigh Performance Gradient MRI System",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43094285/",
 "doi": "10.1002/nbm.70443",
 "authors": "Cook M, Garrett T, Kara D et al.",
@@ -414,7 +97,7 @@
 {
 "title": "Quantitative MRI Relaxation Parameters for Hypoxia Assessment in 3D Cancer Cell Spheroids",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43081891/",
 "doi": "10.1002/nbm.70447",
 "authors": "Abarashi M, Fallone CJ, Peterson TA et al.",
@@ -425,7 +108,7 @@
 {
 "title": "EffNetV2M-ViT: A Hybrid Deep Learning Model for MRI-Based Differentiation of Glioblastoma and Brain Metastasis",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2026-12-15",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43074481/",
 "doi": "10.1002/nbm.70438",
 "authors": "Berg M, Haleva E, Ben-Eliezer N et al.",
@@ -435,9 +118,76 @@
 ]
 },
 {
+"title": "Elastin-specific Molecular Magnetic Resonance Imaging Reveals Spatiotemporal Extracellular Matrix Remodeling at the Tumor-stroma Interface During Prostate Cancer Progression",
+"source": "Investigative radiology",
+"date": "2026-12-15",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42452893/",
+"doi": "10.1097/RLI.0000000000001302",
+"authors": "Kader A, Mangarova DB, Gödde H et al.",
+"tags": [
+"Body"
+]
+},
+{
+"title": "Quantitative Synthetic MRI in Body Imaging: Technical Basis, Current Applications, and Future Directions",
+"source": "Investigative radiology",
+"date": "2026-12-15",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42219960/",
+"doi": "10.1097/RLI.0000000000001297",
+"authors": "Maikhuu J, Hagiwara A, Sano K et al.",
+"tags": [
+"Quantitative"
+]
+},
+{
+"title": "Nonclinical Safety Assessment of Digadoglucitol, a Novel Magnetic Resonance Imaging Contrast Agent for the Central Nervous System",
+"source": "Investigative radiology",
+"date": "2026-12-15",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42170717/",
+"doi": "10.1097/RLI.0000000000001296",
+"authors": "Bonafè R, Coppo A, Queliti R et al.",
+"tags": [
+"Safety"
+]
+},
+{
+"title": "Impact of reader expertise on PI-RADS assessment of prostate transition zone lesions: Diagnostic performance, inter-reader agreement, and resource implications",
+"source": "European journal of radiology",
+"date": "2026-11-09",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43008425/",
+"doi": "10.1016/j.ejrad.2026.113347",
+"authors": "Spoto F, Demozzi E, Monterubbiano L et al.",
+"tags": [
+"Body"
+]
+},
+{
+"title": "HSMD: A Hilbert-scanning mamba dense network for 3D MRI reconstruction",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-07",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42998701/",
+"doi": "10.1016/j.mri.2026.110839",
+"authors": "Liu Z, Chi J, Yang J et al.",
+"tags": [
+"Fast imaging"
+]
+},
+{
+"title": "Deep learning-derived functional MRI connectivity maps of cervical spinal cord segments during hand grasping",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-07",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42998699/",
+"doi": "10.1016/j.mri.2026.110840",
+"authors": "Khan D, Rehman HZU, Jadoon K",
+"tags": [
+"AI",
+"Neuro"
+]
+},
+{
 "title": "Diagnostic performance and interobserver agreement of MRI for pancreatic cystic lesions: a multi-reader study with surgical histopathologic correlation",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-11-05",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43051027/",
 "doi": "10.1016/j.ejrad.2026.113342",
 "authors": "Elsherif SB, Saba B, Kim J et al.",
@@ -448,7 +198,7 @@
 {
 "title": "Enhanced visualization and quantitative evaluation of traumatic vertebral bone marrow edema using multiparameter fusion imaging with spectral CT",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-11-05",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43025041/",
 "doi": "10.1016/j.ejrad.2026.113341",
 "authors": "Zhang Y, Luo S, He A et al.",
@@ -458,20 +208,42 @@
 ]
 },
 {
-"title": "Impact of reader expertise on PI-RADS assessment of prostate transition zone lesions: Diagnostic performance, inter-reader agreement, and resource implications",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43008425/",
-"doi": "10.1016/j.ejrad.2026.113347",
-"authors": "Spoto F, Demozzi E, Monterubbiano L et al.",
+"title": "Enhancing the Motion Robustness of Breath-Held 3D T1-Weighted Abdominal MRI Using a Cartesian Acquisition With Spiral Profile Ordering",
+"source": "Magnetic resonance in medicine",
+"date": "2026-11-04",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42983074/",
+"doi": "10.1002/mrm.70641",
+"authors": "Scudeletti A, Stelter J, Weiss K et al.",
 "tags": [
 "Body"
 ]
 },
 {
+"title": "Correlation between the IVIM-MRI based tissue perfusion parameters and blood flow index measured by diffuse correlation spectroscopy",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-04",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42982246/",
+"doi": "10.1016/j.mri.2026.110838",
+"authors": "Mogharari N, Lipinski K, Wojtkiewcz S et al.",
+"tags": [
+"Spectroscopy"
+]
+},
+{
+"title": "Deep-Reorder: Refined Motion Correction for 3D Brain MRI via Iterative Data Regrouping",
+"source": "Magnetic resonance in medicine",
+"date": "2026-11-04",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42979709/",
+"doi": "10.1002/mrm.70634",
+"authors": "Beljaards L, van Osch MJP, Nagtegaal M et al.",
+"tags": [
+"Neuro"
+]
+},
+{
 "title": "Upper airway morphometry in acute neck infections: Clinical associations and deep learning-based segmentation",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-11-04",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42998630/",
 "doi": "10.1016/j.ejrad.2026.113340",
 "authors": "Viertonen V, Sirén A, Widell A et al.",
@@ -480,9 +252,68 @@
 ]
 },
 {
+"title": "Diagnostic accuracy of Neuromelanin-sensitive MRI for Parkinson Disease: A systematic review and meta-analysis",
+"source": "European journal of radiology",
+"date": "2026-11-03",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42994071/",
+"doi": "10.1016/j.ejrad.2026.113322",
+"authors": "Ferreira EC, Nascimento Salomão Santos CF, Maia Hezel IV et al.",
+"tags": [
+"Neuro"
+]
+},
+{
+"title": "Measurement-derived residual-risk verification through four-way k-space partitioning in self-supervised accelerated brain MRI",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-02",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42971516/",
+"doi": "10.1016/j.mri.2026.110834",
+"authors": "Osei RS, Osei F, Ampadu SO",
+"tags": [
+"Fast imaging",
+"Neuro"
+]
+},
+{
+"title": "Quantitative characterization of spatial frequency-dependent effects of conjugate gradient reconstruction in relation to k-space fill ratio in non-contrast-enhanced ultra-short echo time brain magnetic resonance angiography",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-02",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42971515/",
+"doi": "10.1016/j.mri.2026.110836",
+"authors": "Harada S, Takatsu Y, Murayama K et al.",
+"tags": [
+"Fast imaging",
+"Neuro",
+"Quantitative"
+]
+},
+{
+"title": "Diffusion tensor imaging and structural MRI reveal early microstructural injury and progressive atrophy of the olfactory bulb in type 1 diabetic rats",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-02",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42971514/",
+"doi": "10.1016/j.mri.2026.110837",
+"authors": "Gao L, Huang M, Chen J et al.",
+"tags": [
+"Diffusion"
+]
+},
+{
+"title": "Retraining-free multi-task MR image restoration using a pretrained diffusion model with Bayesian optimization",
+"source": "Magnetic resonance imaging",
+"date": "2026-11-02",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42971513/",
+"doi": "10.1016/j.mri.2026.110833",
+"authors": "Fujita N, Terada Y",
+"tags": [
+"AI",
+"Diffusion"
+]
+},
+{
 "title": "Diffusion-weighted MRI-derived μ(Diff) index and extracellular volume fraction for severity classification of acute pancreatitis",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-11-01",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42994072/",
 "doi": "10.1016/j.ejrad.2026.113325",
 "authors": "Song X, Chen Y, Xiong Y et al.",
@@ -492,31 +323,86 @@
 ]
 },
 {
-"title": "Diagnostic accuracy of Neuromelanin-sensitive MRI for Parkinson Disease: A systematic review and meta-analysis",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42994071/",
-"doi": "10.1016/j.ejrad.2026.113322",
-"authors": "Ferreira EC, Nascimento Salomão Santos CF, Maia Hezel IV et al.",
+"title": "Design of a power independent of number of slices presaturated ultrashort echo time sequence for accelerated short-T(2) imaging",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-30",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42962832/",
+"doi": "10.1016/j.mri.2026.110831",
+"authors": "Reich JA, MacMillan EL, Feldman RE",
+"tags": [
+"Fast imaging"
+]
+},
+{
+"title": "Fast Multiparametric ASL MRI via Multi-Dimensional Acceleration and Subspace Reconstruction",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-27",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42946684/",
+"doi": "10.1002/mrm.70642",
+"authors": "Hassanpour Golagani E, Li Y, Liang X et al.",
+"tags": [
+"Fast imaging"
+]
+},
+{
+"title": "GlioVision: A multimodal MRI framework for non-invasive prediction of glioma molecular biomarkers",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-27",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42946104/",
+"doi": "10.1016/j.mri.2026.110829",
+"authors": "Nazir A, Cheema MN, Hsu YC et al.",
 "tags": [
 "Neuro"
 ]
 },
 {
-"title": "Measuring prostate cancer lesion size on serial MRI during active surveillance: A multi-centre observational study",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42945842/",
-"doi": "10.1016/j.ejrad.2026.113233",
-"authors": "Pakpoor J, Englman C, Adebusoye B et al.",
+"title": "The b-Value Dependence for Higher-Degree Spherical Harmonic Powers of the Diffusion MRI Signal Follows Stick Model Predictions in White Matter",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-25",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42928508/",
+"doi": "10.1002/mrm.70630",
+"authors": "Moss HG, Jensen JH, Benitez A",
 "tags": [
-"Body"
+"Diffusion"
+]
+},
+{
+"title": "Association of whole-body Dixon MRI-derived abnormal bone marrow volume with prognosis in newly diagnosed multiple myeloma",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-24",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42925901/",
+"doi": "10.1016/j.mri.2026.110827",
+"authors": "Huang S, Zhou J, Wang Q et al.",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "Denoising of multi b-value diffusion-weighted MR imaging using an improved non-local means filter",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-24",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42925900/",
+"doi": "10.1016/j.mri.2026.110828",
+"authors": "Lin YC, Liu CK, Huang HM",
+"tags": [
+"Diffusion"
+]
+},
+{
+"title": "HARP: HARmonizing In-Vivo Single-Shell Diffusion MRI Using Phantom-Only Training",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-24",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42920395/",
+"doi": "10.1002/mrm.70640",
+"authors": "Jeong H, Liu Q, Keenan KE et al.",
+"tags": [
+"Diffusion"
 ]
 },
 {
 "title": "Pancreatic mucinous cystic neoplasms in adults: An update on the role of CT and MRI for risk stratification",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-10-24",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42933251/",
 "doi": "10.1016/j.ejrad.2026.113326",
 "authors": "Nguyen TTL, Barat M, Marchese U et al.",
@@ -525,32 +411,56 @@
 ]
 },
 {
-"title": "Deep learning classification of benign and malignant adnexal lesions on pelvic MRI",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42925842/",
-"doi": "10.1016/j.ejrad.2026.113308",
-"authors": "Mokry T, Bischoff A, Netzer N et al.",
+"title": "Weakly Convex Ridge Regularization for 3D Non-Cartesian MRI Reconstruction",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-22",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42921960/",
+"doi": "10.1002/mrm.70632",
+"authors": "Wache GS, G R C, Tanabene A et al.",
+"tags": [
+"Fast imaging"
+]
+},
+{
+"title": "A deep learning radiomics model based on multiparametric MRI for predicting the efficacy of neoadjuvant chemotherapy in axillary lymph nodes of breast cancer",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-21",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42906870/",
+"doi": "10.1016/j.mri.2026.110823",
+"authors": "Liu M, Li R, Chen A et al.",
 "tags": [
 "AI",
 "Body"
 ]
 },
 {
-"title": "Diagnostic value of breast MRI and Kaiser score in BIRADS 0 and 4 lesions compared with histopathology and follow-up",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42913345/",
-"doi": "10.1016/j.ejrad.2026.113310",
-"authors": "Zengin E, Şimşir BD, Çevik ME et al.",
+"title": "Assessment of RF-Induced Heating of Stainless-Steel Sternal Wires at 7 T MRI",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-21",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42904586/",
+"doi": "10.1002/mrm.70638",
+"authors": "Kikken MWI, Osman L, Mokhles MM et al.",
 "tags": [
-"Body"
+"Ultra-high field",
+"Safety"
+]
+},
+{
+"title": "Whole-Ventricle Cardiac Cine MRI in a Single Breath-Hold With Slice- and Time-Dependent Deep Image Prior at 0.55T",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-21",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42904564/",
+"doi": "10.1002/mrm.70635",
+"authors": "de la Sotta R, Catalán T, Rivera C et al.",
+"tags": [
+"Low field",
+"Cardiac"
 ]
 },
 {
 "title": "Clinical evaluation of deep learning-based acquisition and reconstruction techniques for accelerated 2D shoulder magnetic resonance imaging acceleration at 3 T",
 "source": "Skeletal radiology",
-"date": "2027-01-01",
+"date": "2026-10-21",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42905151/",
 "doi": "10.1007/s00256-026-05388-9",
 "authors": "Zech JR, Wong TT, Quarterman P et al.",
@@ -563,7 +473,7 @@
 {
 "title": "Noninvasive assessment of renal allograft function with multiparametric MRI: DWI, DTI, and ASL compared with eGFR",
 "source": "Magnetic resonance imaging",
-"date": "2027-01-01",
+"date": "2026-10-19",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42896720/",
 "doi": "10.1016/j.mri.2026.110818",
 "authors": "Li W, Gao F, Zhang J et al.",
@@ -572,20 +482,31 @@
 ]
 },
 {
-"title": "Medical image analysis for three-dimensional reconstruction in adolescent idiopathic scoliosis: Imaging inputs, reconstruction methods, validation evidence, and research gaps",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42896450/",
-"doi": "10.1016/j.ejrad.2026.113295",
-"authors": "Dai L, Cheng L, Wu C et al.",
+"title": "Determining the turbulent energy spectrum tensor using multidimensional diffusion MRI",
+"source": "Magnetic resonance imaging",
+"date": "2026-10-18",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42893729/",
+"doi": "10.1016/j.mri.2026.110816",
+"authors": "Clarke D, Topgaard D",
 "tags": [
-"Fast imaging"
+"Diffusion"
+]
+},
+{
+"title": "Diagnostic value of breast MRI and Kaiser score in BIRADS 0 and 4 lesions compared with histopathology and follow-up",
+"source": "European journal of radiology",
+"date": "2026-10-18",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42913345/",
+"doi": "10.1016/j.ejrad.2026.113310",
+"authors": "Zengin E, Şimşir BD, Çevik ME et al.",
+"tags": [
+"Body"
 ]
 },
 {
 "title": "Adaptive local region super-resolution for high-field MRI: A diffusion-based approach with structural and frequency-domain constraints",
 "source": "Magnetic resonance imaging",
-"date": "2027-01-01",
+"date": "2026-10-18",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42893731/",
 "doi": "10.1016/j.mri.2026.110815",
 "authors": "Zuo J, Yang H, Tang Y et al.",
@@ -594,9 +515,20 @@
 ]
 },
 {
+"title": "Inertial Navigation Assisted Motion Correction for Brain MRI",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-17",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42892702/",
+"doi": "10.1002/mrm.70626",
+"authors": "Arslan MT, Calakli F, Auger J et al.",
+"tags": [
+"Neuro"
+]
+},
+{
 "title": "A hierarchical residual Swin transformer with dual-level locality compensation for accelerated MRI reconstruction",
 "source": "Magnetic resonance imaging",
-"date": "2027-01-01",
+"date": "2026-10-17",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42892403/",
 "doi": "10.1016/j.mri.2026.110820",
 "authors": "Huang J, Sun G, Li X et al.",
@@ -606,9 +538,66 @@
 ]
 },
 {
+"title": "Deep learning classification of benign and malignant adnexal lesions on pelvic MRI",
+"source": "European journal of radiology",
+"date": "2026-10-16",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42925842/",
+"doi": "10.1016/j.ejrad.2026.113308",
+"authors": "Mokry T, Bischoff A, Netzer N et al.",
+"tags": [
+"AI",
+"Body"
+]
+},
+{
+"title": "Medical image analysis for three-dimensional reconstruction in adolescent idiopathic scoliosis: Imaging inputs, reconstruction methods, validation evidence, and research gaps",
+"source": "European journal of radiology",
+"date": "2026-10-16",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42896450/",
+"doi": "10.1016/j.ejrad.2026.113295",
+"authors": "Dai L, Cheng L, Wu C et al.",
+"tags": [
+"Fast imaging"
+]
+},
+{
+"title": "Rotating Frame Spin-Lock Cardiac MRI Method at 9.4 T Can Characterize Diffuse Fibrosis in Progressing Hypertensive Heart Disease in Mice",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-14",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42870543/",
+"doi": "10.1002/mrm.70636",
+"authors": "Kiviluoto R, Törmä D, Tawfek A et al.",
+"tags": [
+"Ultra-high field",
+"Cardiac"
+]
+},
+{
+"title": "Abbreviated MRI and Ultrafast MRI of the Breast",
+"source": "Journal of magnetic resonance imaging : JMRI",
+"date": "2026-10-13",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42869660/",
+"doi": "10.1002/jmri.70477",
+"authors": "Lemainque T, Kuhl CK",
+"tags": [
+"Body"
+]
+},
+{
+"title": "Prandial Effects on Intravoxel Incoherent Motion Quantification in the Liver",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-12",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42864725/",
+"doi": "10.1002/mrm.70623",
+"authors": "Simchick G, Shamim AMKM, Anagnostopoulos A et al.",
+"tags": [
+"Body"
+]
+},
+{
 "title": "Deep learning super-resolution enhances MRI radiomics for predicting placenta accreta spectrum and invasiveness",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-10-11",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42887436/",
 "doi": "10.1016/j.ejrad.2026.113268",
 "authors": "Yang CZ, Qin LH, Chen L et al.",
@@ -617,22 +606,9 @@
 ]
 },
 {
-"title": "Quantitative ultrasound-derived estimated fat fraction for detection and grading of metabolic dysfunction-associated steatotic liver disease in a pediatric population",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42874221/",
-"doi": "10.1016/j.ejrad.2026.113294",
-"authors": "Wang Y, Du L, Yang C et al.",
-"tags": [
-"Body",
-"Quantitative",
-"Spectroscopy"
-]
-},
-{
 "title": "Periprostatic adipose tissue imaging in prostate cancer: Imaging phenotypes, task-specific spatial strategies, and multicompartment integration-a critical review",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-10-10",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42874220/",
 "doi": "10.1016/j.ejrad.2026.113296",
 "authors": "Huang J, Zhang Y, Yang O et al.",
@@ -641,20 +617,9 @@
 ]
 },
 {
-"title": "Microstructural assessment of hypertrophic cardiomyopathy with preserved left ventricular ejection fraction using second-order motion-compensated spin echo diffusion tensor cardiovascular magnetic resonance imaging",
-"source": "European journal of radiology",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42874219/",
-"doi": "10.1016/j.ejrad.2026.113279",
-"authors": "Xu J, Wang S, Du F et al.",
-"tags": [
-"Diffusion"
-]
-},
-{
 "title": "Deep learning-based super-resolution reconstruction for improved image quality in shoulder MRI",
 "source": "European journal of radiology",
-"date": "2027-01-01",
+"date": "2026-10-10",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42874216/",
 "doi": "10.1016/j.ejrad.2026.113282",
 "authors": "Yuan W, Luo W, Zhao Y et al.",
@@ -665,25 +630,60 @@
 ]
 },
 {
-"title": "Abbreviated MRI and Ultrafast MRI of the Breast",
-"source": "Journal of magnetic resonance imaging : JMRI",
-"date": "2027-01-01",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42869660/",
-"doi": "10.1002/jmri.70477",
-"authors": "Lemainque T, Kuhl CK",
+"title": "Quantitative ultrasound-derived estimated fat fraction for detection and grading of metabolic dysfunction-associated steatotic liver disease in a pediatric population",
+"source": "European journal of radiology",
+"date": "2026-10-09",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42874221/",
+"doi": "10.1016/j.ejrad.2026.113294",
+"authors": "Wang Y, Du L, Yang C et al.",
 "tags": [
-"Body"
+"Body",
+"Quantitative",
+"Spectroscopy"
+]
+},
+{
+"title": "Microstructural assessment of hypertrophic cardiomyopathy with preserved left ventricular ejection fraction using second-order motion-compensated spin echo diffusion tensor cardiovascular magnetic resonance imaging",
+"source": "European journal of radiology",
+"date": "2026-10-09",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42874219/",
+"doi": "10.1016/j.ejrad.2026.113279",
+"authors": "Xu J, Wang S, Du F et al.",
+"tags": [
+"Diffusion"
 ]
 },
 {
 "title": "Differences in Intracranial Artery and Brain Impairment Between Pediatric and Adult Moyamoya Disease: A Comparative MRI Study",
 "source": "Journal of magnetic resonance imaging : JMRI",
-"date": "2027-01-01",
+"date": "2026-10-08",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42850808/",
 "doi": "10.1002/jmri.70516",
 "authors": "Du X, Zhang H, Li B et al.",
 "tags": [
 "Neuro"
+]
+},
+{
+"title": "Non-Rigid Motion-Compensated MR Multitasking for Free-Breathing Low-Dose Dynamic Contrast-Enhanced MRI in the Abdomen",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-04",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42830463/",
+"doi": "10.1002/mrm.70568",
+"authors": "Ma L, Wu C, Wang L et al.",
+"tags": [
+"Body"
+]
+},
+{
+"title": "An Adaptive Metasurface for Adjustable Magnetic Resonance Imaging Enhancement at 3 T and 7 T: A Feasibility Study",
+"source": "Magnetic resonance in medicine",
+"date": "2026-10-02",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42823856/",
+"doi": "10.1002/mrm.70618",
+"authors": "Jacobs PS, Narvekar P, Wilson NE et al.",
+"tags": [
+"Ultra-high field"
 ]
 }
 ],
@@ -1216,6 +1216,15 @@
 ]
 },
 {
+"title": "Breast cancer: MRI shows which patients can skip radiotherapy after surgery",
+"source": "healthcare-in-europe.com",
+"date": "2026-12-13",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5",
+"tags": [
+"Body"
+]
+},
+{
 "title": "Self-service MRI chair aims to ease hospital staff shortage",
 "source": "IO+",
 "date": "2026-12-11",
@@ -1239,15 +1248,6 @@
 "tags": []
 },
 {
-"title": "Preoperative MRI helps early breast cancer patients skip radiotherapy",
-"source": "News-Medical",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5",
-"tags": [
-"Body"
-]
-},
-{
 "title": "MRI Magnet and Scanner Arrive as Drew-led Government Advances Diagnostic Services at JNF General Hospital",
 "source": "SKNIS",
 "date": "2026-12-10",
@@ -1262,15 +1262,6 @@
 "tags": [
 "AI",
 "Body"
-]
-},
-{
-"title": "Similar Efficacy, Safety Seen With Low-Dose Gadolinium MRI",
-"source": "Medscape",
-"date": "2026-12-08",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDZmZXF4YUVQRHRfM3NiQllQd29vRFZWbFVFVmZuN1B4MmtTSzk2RjdWWVlpT1M2RWs0bHN5ODN6WFY5cGZ2Z1AtVEJtYkd4eGxxdnM4RmpwdlFGQks4TVJVbUtZMmNuMFVoa012RC1jWDBlWkR6aklodEFhMVNYVWYyS01ZSWpBN3pGWDE2X3VNMW9yNjhwcEMxUDdaUWJnQlBnWQ?oc=5",
-"tags": [
-"Safety"
 ]
 },
 {
@@ -1369,18 +1360,19 @@
 "date": "2026-12-01",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Wd2xUNFFIa0ltOHlqdTBzc3JTakpTckRFaE5wRVQzcTFZOXNrS0lraFl0ZVhZY00zVTR5dm5ONFBKN21BdGpxWmw1SzBMMVVFazlwN19PdXFzcnRBRFB2Smp3TzRUdDNjUXYxOVlB0gFyQVVfeXFMTlNKUzlNWlF3NjFzX2dVY29UaHZlWHRPNzg4QXh5a09LS3Y5WGFER0k3aHFvTU40aHRFaGY5VThEZ0c2Wi1iTzc2eXlBOUNTdjUzcVdwdDAzLTB2NVNGQm0zdm1COXpoRm9wQmZNM01Qd0JR?oc=5",
 "tags": []
+},
+{
+"title": "Can AI Risk Prediction Optimize the Use of Supplemental MRI in Breast Cancer Screening?",
+"source": "Diagnostic Imaging",
+"date": "2026-12-01",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEhMRl9nT0RyNnUwT2tkbHhqQjh3NTNYY1dLM0tMQ3BlalFBdEhMNjRCNXU2bU9xVmpfUU56ZkhoOWtFZkdzOV9pdFlmbUNnejdBNFlQaEN3bWZJbXdrcldpdGd2SkVPd1YzSGo3bTF6SkNhSmFTVnN4TEZqNjcxM3JhaS02N0tYVlBNUk9kNDVoaVlkWHp2YXQyQ3BIZ0QzcFJiYW1rdWdjWnpuOUZzWVBB?oc=5",
+"tags": [
+"AI",
+"Body"
+]
 }
 ],
 "incidents": [
-{
-"title": "MRI shows which breast cancer patients can skip radiotherapy",
-"source": "AuntMinnie",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2R0ajhMNFMyc2xWekg2U2RIVGdiYkk1ZkZCeWY5YlpCWjd6cjUxZGFxQnY4WklpM3lkWEJ3S3JUZ1p6cU04S1p5ck1hcGZUZEpLVVNzVERfQU52cUxSajVBdUYyUGo5OGhtRVBOMFNYczF1N01wY2R4dmdmQk9YcUdaMUMzM1FkSUo0eS02S2NERWdmcFU4Y3JqWDB4NUdlY1RCWExaR1pDS0FfbnozdFAxSXZpdXZvQkdrekRMaw?oc=5",
-"tags": [
-"Body"
-]
-},
 {
 "title": "Commanders reveal good news on Jayden Daniels after MRI on injured ankle",
 "source": "Yahoo Sports",
@@ -1397,75 +1389,6 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRVFtWUp4dW1RSGhpenJJZDliV1NfUTlZNEFrVXowUGdBVVdIdnp1ZXZwbERTc29iWTBaVExKejRBbVlEQVpWaGhvaTFNbkFnZnhrcHlqZWgwVnVuRGNwZFFudkRmeGNYcUpKcGdhaHM5Zi1IUkN2TUYxR1dfeC04T1NvT05uQlhFUjlPa1FZX0hTV2YxNW9UR2JqVlpyclBEV3lkMHpiZzlfaktGOWc4WHIzeUNqUQ?oc=5",
 "tags": [
 "MSK"
-]
-},
-{
-"title": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine",
-"source": "ESPN",
-"date": "2026-11-30",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN28xWHBkZk1vVVJSM3hWdHBhR1NlWVhYbFJWbzA4Tm5qck5sV2RrdEFkRmRCckJQLU94WEI3NlI5d1pscU5qRUlDRjZkSnl2MVRtTW1PV0pwSWM2MlU2R0VmcnlfZnNBcmVNOWdkZzZDUDluSWhwX016S251empxUjdtUUZxY0JweENmcENIWlJXTmZXbFE?oc=5",
-"tags": [
-"MSK"
-]
-},
-{
-"title": "Imaginostics signs MOU with Siemens for quantitative vascular MRI",
-"source": "AuntMinnie",
-"date": "2026-11-25",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3NqV05aX2E1elBNMjdaMzVXOWY5Um5UZlA1dnJvOU1mLXBMVVJmSkRnU0d4YXM4dzVERXVQWDlRVE1naWxEVXBoRXpkUEFGR3hkMGFHQUhyVDJ6NG9lU2p4OHpUbEdPbVp5VlBfNFl0eHBCNzFncXpWMTBRT2w0M3lHTHpwS2dUcXlhYmc1MzRTTDJabWhYZFV4VDNIRGJqdV9TbTNXSEVHOFNmWWRXc01EbG5WN1ZxV0swbW5fS1lYUQ?oc=5",
-"tags": [
-"Quantitative"
-]
-},
-{
-"title": "AI matches radiologists on prostate cancer MRI across 22 countries",
-"source": "AuntMinnie",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeEtEQ19QRkh3cDdSdzJRRDk3c0t2bUM1VUJqRnh6ZzVic0pqSUJsMnRHRk1jdldJemZBVUdPRTFfdnpuZlFvTTNaNXRPM215TGdWLVRLcXpKSGtSdkc5MkVOSmV0b0Y0TWkyRnlNa2dWbnBubFZuVEp2Y29tQ2ZfMGN0WENpODk5OE5vSHlaWHNKY2V4MFVpWjFNbmp1ekNSdU1KZDg5WVVMa0ZWRWdZRkxmLUIzNmNraWllcDdiLTJDRUIyM2NF?oc=5",
-"tags": [
-"AI",
-"Body"
-]
-},
-{
-"title": "Fujifilm launches new version of Echelon Synergy 1.5T MRI",
-"source": "AuntMinnie",
-"date": "2026-11-20",
-"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTzM1eXJteTdiT1lxcG1ETS1vdm42SHpQMlZHSmF6ZXc2YldZWTBaZUNpOWwwQTdtZXRhTHZMM1YwY1NRbnV1SVZhcEczbENxemsyVl9LNVIwbWVmOXJiZUhubG9MVG5TTS05VkxTYlZLd3U2Z29UOHRWTC02ZWVXa2kxX2J5NEFxeENrZnFHNXM2RDlhSkJLVGlQa1VodXkwY0F4bTZOendTcFpub2tEQnVpY2h0YTIyRjVLcGlvdXhVUjRNR3VLVTh1b29HZVpfNFE4cFpMeVBYaFR4YzdqMkNzcnZCaUdvRmpjNw?oc=5",
-"tags": []
-},
-{
-"title": "GEHC’s manganese MRI contrast agent advances to phase III",
-"source": "AuntMinnie",
-"date": "2026-11-19",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa0l4QUtWdVRWbURPSks4eVFoOV83QmhNa0p5M0hLSTFObWtLN2RsZGt4dGxUMDdJcWlLTC0yUEl5RWpmajNHOHNNcFdkdnMwSG1SVDgyMVRZZFQ4ZDBfRnFiSGFMSEN1RFVqc2s4bF91NVl4QkZpS2xtMjN1RUdzc1JpV1o2VUlVTlZiV1IxcFNuU2ZuWmJTdXltTmhpa1RiQnF1SGZIUEtpTl94LWNzRUpPektKd1ZiakVRSHY5Ung0VEJZQjgtNQ?oc=5",
-"tags": [
-"Safety"
-]
-},
-{
-"title": "Stephen Curry hurts abdomen, heads for MRI with Warriors' concern level 'high'",
-"source": "ESPN",
-"date": "2026-11-11",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGZHdVVLTE53TGFBaUpNd04zNmFYbV95bUduQ1ZjZHdPS205bVFOZXd2MGhFOUpXa052TDVZV3k4Rk5wdmY0d1dXQUMwM0hVU3VlaUZEXzRObHdWWk1va08wZlZkN05UTUMwUjBYWWl4eGszTWVteWlDTXJOcmp0bVQ2Ny1oOE03aVBiVlNzem9GOXhuRFc4?oc=5",
-"tags": [
-"Body"
-]
-},
-{
-"title": "CaliberMRI launches new preclinical MRI phantom",
-"source": "AuntMinnie",
-"date": "2026-11-11",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpVc1JFeldKZzZiZ01YQmJRMkliQ0dDS19hVjd3SkVLc0U2dmE4UjJ4V2hYT0Z5ZW5SVTBVdDdwUHFtWnJTY2swUk1wNUdfSjFEYzh2MXBDTjdiVnJLUTMzVkhjUGw5eUR6cVRHdnNTSlpqNnYwWHdXN3hlLXExc3dIclNQWVNLZjF1cmhCVUx4UGtEMVZoZUY0Q2V2SzlmY01sb1VhVFBDdw?oc=5",
-"tags": []
-},
-{
-"title": "Cairn Surgical highlights trial of MRI-based breast cancer locator",
-"source": "AuntMinnie",
-"date": "2026-11-10",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0xrSThXTGxqcTI2LUdVTmNDdzJud3l5UXRKT3BHazhuU2xaLXVTclVOMTIwWGozUGZRRGd4Y2xzcE1tMTI0VG1nd01pZl9XaHNJVEtJY09oUXkzZTdvLUkzWHhZQ3ZNS21lT0RKdEE4b0s3UUhtQnM5eGNZX1NzVzBFNjBReDZqeWl2UVFWWGxxSDI5dTczRFNwdURrLVhCUVdvd3hoTzdnQXJIbUlONG9JQVU1SzZxVThNMFIwNjFlUQ?oc=5",
-"tags": [
-"Body"
 ]
 },
 {
@@ -1493,13 +1416,6 @@
 "tags": []
 },
 {
-"title": "Corsmed launches free tier of MRI simulator",
-"source": "AuntMinnie",
-"date": "2026-11-06",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEtCNzVqVHFLSENza192MTlxeEFNdTVlMDlvNE53eFFySnM3Z05ZS2dqemNtbjFwWDg5VkZnTWZxZVZmQlNFMW40NTFUVWlpQTZSang3TUtrampQMVh0OU56RUc4eFZFLXBmd0ZDZ0o4dXkxakVIZVllUEk5MWdBRENpRmRYSmJxdW8xd2s1N1JkSEJSd3d4WkxvZ2hWYUlITWs4Z3pLRldwVjd6Tk1Z?oc=5",
-"tags": []
-},
-{
 "title": "Podcast: Why 'minimum' MRI safety standards aren’t minimum enough",
 "source": "AuntMinnie",
 "date": "2026-11-03",
@@ -1516,15 +1432,6 @@
 "tags": []
 },
 {
-"title": "MRI model reveals how 3D knee shape influences ACL loading",
-"source": "AuntMinnie",
-"date": "2026-10-30",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzNQaFlnbHB6aGZzaVNmclhNVmtKWE5sMklWMnBoTmUxOFNvU045RlJNQmg5aHdwY1VEeWxvODVNYnhvRG96STVIZ1ZqeUZkS0FRYlNDcnJUNXFFRkNZbTZ2b3JXcWJodUNLSnVVQmZKRFZfdHN4TGdwUkVUZjhKcEdNcVdCVVh0T1RYYXlYcXBPS0c3blg2dVBQSHpkOUlnLXNlWnE1ZGQwbWljWW1YMG1vUVljT1U0SnpSZA?oc=5",
-"tags": [
-"MSK"
-]
-},
-{
 "title": "Vikings Schedule MRI for Injured Running Back",
 "source": "Yahoo Sports",
 "date": "2026-10-25",
@@ -1532,14 +1439,103 @@
 "tags": []
 },
 {
-"title": "Prenuvo MRI study ties sleep efficiency to brain, metabolic health",
+"title": "Podcast: California report reveals MRI safety jurisdiction limits",
 "source": "AuntMinnie",
-"date": "2026-10-23",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUw5WE1qU2JkXzVOT0JEckNvNWhfMnMtNjkxWmlkUTNwQVFPTG1BSFdvUHhpM3h3aUd2Y1ZyNEhCMm1GZy1TdjRQV0Frb216Xy1IXzNMWjNxbTBPc0Q5UHdjWlNnR216bjBkeHRyZGVfcGYtUWNsU2t0a1dFdjBMMUZManpTODZGRWliblBjZFQ4TjR2X19CbGVTTHdkeDNIMHJUQjdOQzBLZUM1dmx5Ym5QUTFmN3R3dElucVliZWY1Zw?oc=5",
+"date": "2026-10-06",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGYydnF0ZXM2ZFhoU2hxNTN2VXFPY25lSlVRc3l2YXZWWFdzWWF3SFdiemVtZkVJenZOT0RiRFBqZFRVWG5rdUZNaElFTzZ0Umc4YjFYeER0TDRJaGV1dGh2dWFLdzMwYm9laGVVZ1NqWVV4OXRVMkl2Y2RNZGZGNms5ZC1ESkI5aE9hdTVpLTJqd3d6M0JXTElaUTR2UEFKc1JfYlVuSDFmU0w4bm5tRE1hb2lFZWxBS2ZYMGdwTmxNc3dE?oc=5",
 "tags": [
-"Neuro",
-"Spectroscopy"
+"Safety"
 ]
+},
+{
+"title": "Ravens QB Lamar Jackson to undergo MRI on injured ankle",
+"source": "Yahoo Sports",
+"date": "2026-10-05",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDBZN2hDdTFtT0h1a0tVUVVXcHlCbFhyZndGWldKZE5JVklZQ3Q1NHUyYTB4clBNdERRcVhkQ21WRVQxVG5pSjdMVWhNMURISVJhdXFPNDFNVTUyRDdpd1NvbWliLVpWNFUzUnAycUxpTmF4Nm12WmlEdWptaXNPS0l1cnYzQTQ?oc=5",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "Jaxson Dart Injured, Latest Rumors on Giants QB After MRI Results 'Worse' Than Feared",
+"source": "Bleacher Report",
+"date": "2026-09-22",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnVydkVNQWhJU182cHJ5UlJJbGcwS2dtUmtXdGUzdWFjcmRsNm9ETkJIbE03TzhKbnNzbDVEcTItLXhaMi1KQ1lSZ3J1RUxCUHhXdmNYZU5TSjNLWEpkR0Q2WXZLc2NDQV9IX2ZpdDJaUzVOM2lBblo1S1lFZHkyYWpQbzYxSWI3Q2ZZUTA2ZmFIaG9wX21TRzVneWphaEFXTDJ5ekhUVUdnYmx0UE90cWRJQUNsUV90Y3Zn?oc=5",
+"tags": []
+},
+{
+"title": "Report: Jets WR Omar Cooper to have MRI on injured ankle",
+"source": "NBC Sports",
+"date": "2026-09-13",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1FNR3Z3NlN4UGlQVFVGamdYQTU3VnlxcmpiTVJraTliMFc3d1F0dXFOWmJmVmJZaG01dTJGZElhOEs3ejJuRDVaX1AzTjl1dFVPZ21JVjBPeDAtU1VSMGxoLXZlZ2dLMmJwNTlqb3o0c2J6OGRjbklrUmtnVF91NzduOWlHSXMwMVZkdEI1WVkxVHA1ZVdUNlV6dUhkMmNzM0Z2cEx3YzNha3RIcjhuT0J4b0d1aE5T?oc=5",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "Seahawks' Sam Darnold undergoes MRI on injured hip, expected to miss 'some' time",
+"source": "CBS Sports",
+"date": "2026-09-10",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUVoZXRQZmZ6RWFCMEx6bTZERGs1T09Va29ONWtlaFpZRGhJaWtBTU1kc2h2dWVFQ2lUaXlEVlNlQVEzQW42cWQyay05OXUxcTdYSmNBWjkzOFNIN3N5Nk5xY3haS3BYWWJGeFRpbjhNOGM1ZWJzYWtuc1dTUWtZZTM4aklncTl2NkM3YlBQeFBmNkU?oc=5",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "Podcast: MRI safety experts shed light on wishy-washy leadership",
+"source": "AuntMinnie",
+"date": "2026-09-08",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXBPYUNzblVOZ3BsTVZueTh6b29Rd0ZoeUlSTGNiRDlCMUtCVFcycWhkMTZHV3BRQzNWelVGb3lXaVlMS2p5VHFON0l2aUVxakpERnNic01VaHdMNTV6UTNpeHFOdkhfY1NoZ1Z3cjQ3dWI1U2poNDN5U21odFc4enBqazhmdXpFT2YxNjZiZHZ3VE9FaHRMdk5venRNcThPcFo3Y3JxaElROXpKVVlhMzBQTFBGR1FZZ284cFdndFNqQQ?oc=5",
+"tags": [
+"MSK",
+"Safety"
+]
+},
+{
+"title": "Injured Mariners reliever Matt Brash undergoes MRI",
+"source": "Seattle Sports",
+"date": "2026-09-03",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV1NQUTlZZ1pyNmFzZW41SkwwRUdDMHh0cGowUDlmMFBKOEFmOU5qMEZ1MG9XMzBZbENQa2x0TUlId0lfTXY4X0h0NlFyRnNER3RzNjNXcENYTm0wMF80Vi1CZ1BHNWMyVVpTVjljZTd2MWZsanpONktGYmtrRXZRUVRjVFo5T2xIVjNQRW14TE44VzFweXp3NTJQeC1UWWozSEEtT242dmtrbXFXd0dF?oc=5",
+"tags": []
+},
+{
+"title": "O'Neill heading to injured list after MRI shows a rotator cuff strain",
+"source": "MLB.com",
+"date": "2026-08-26",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BUnhGNHVxNnFLZEtLUks4YTdOdUVtSjRpRWstZnNsUjJ4QnJwNkJHSkhQVXlueVZKTE9xdkZrZTREdGdFc3ZFdU5odjNRNTktVnBoTm82djg5el9tdWpEeWpJSFBzNmxKaVZ5VXlB0gF6QVVfeXFMT1NOZk5PVEp2cnlDVzc1OWliTzJPZnJWU253enRUMFprb1ZPMGxrazFhVHFVLUhDVHlRbGc0N0NfdjR6NUpHaHVVZ3BCdGxtUU80TkR5clRyWjRoQnpaY1BSQUJTU0xCQUVNVjlweDgyNzN3TmhMSEZvdmc?oc=5",
+"tags": []
+},
+{
+"title": "Podcast: Where do MRI accident reports go?",
+"source": "AuntMinnie",
+"date": "2026-08-25",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMlRDeW9IZWJLaS05bGUzUDlDQTZKSEdBT0FneVhQakhNSkdScllQN2FmQ3Jld29KcU9KVjNwd3I1YWRhS3ZOampvZXNJRHpRUXZTSGRkZ05STEl2c3ZxMzBFU0xPbUJWd2Vmd21mZW1FQUhkbWRCaks3QnI3aEY4OTVqdEdjcVJnazJVdlVRWHZnbzFIWWNQUUZydFpLMzQ?oc=5",
+"tags": []
+},
+{
+"title": "Cowboys' Marquez Valdes-Scantling: Getting MRI on injured knee",
+"source": "CBS Sports",
+"date": "2026-08-13",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkxtN1hyb094Z2RfY0Z2UklCSnNjMURndFNvTEFxRDZkRGdxaC1zbF9HT3FjQjhJY3RrRTN0U0NjbFhOWm95UUZTTEltZE9rYkwwLXlONjM1NS1OenlyNXNOQ0pnZUpHTzE4MDJYTXlXVUFQc0dYdzIzckxBSnhVWkJ3UEVzc1JmV1pxMWNYRWRUWVdOUUEyZVNELWlqUklqSlhZMFc3LTI1MDcwZUE?oc=5",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "Marquez Valdes-Scantling Getting MRI on injured knee",
+"source": "Fantasy Footballers Podcast",
+"date": "2026-08-13",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFQ4cHY5NFZXVmZnNlQ2TDgzQmRiQ3lUcTJ1WU5mTzZXOWhvdFVycjVLU3h1ekxBWkQ5eTRuTGRVM290NE9Qb0FZRnNHNEFEdjlwUlM2cWlvT3g0ODBjTkR3Qkp4UnNGb3d3WklnYmk4YWJ5LUlycnVPc1htb3ZsUjdOcmRiNl8yd2ZPVlg5WGZNM0RsMlFabDRGZE1SWTZkY0JjcUZ3?oc=5",
+"tags": [
+"MSK"
+]
+},
+{
+"title": "5 factors that led to California workplace MRI accident",
+"source": "AuntMinnie",
+"date": "2026-08-11",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzhWNUMtdHVGRkN3WUFCVjcwaXlmeVhpd0xTb1N5VGJzVF9qLTgyR25VVXZSQV9ZUWZndjkzRTRUVWZTT1IzMlNTZDEwMHFiYWpSSzNDNHR5R2FodkFSX056dTI4VVZUNktlS2QyT0ZLUTZBSk9xRjloVDZfSC0zR004T1JoUi1NVUdVSkYzdTJEcXI5ZThpS3FqcTUweTg4cHVRMlhiMjFYYk5faXFHcUYteXgxV0hO?oc=5",
+"tags": []
 }
 ],
 "safety": [
