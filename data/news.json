@@ -1,10 +1,21 @@
 {
-"updated": "2026-12-22T04:03Z",
+"updated": "2026-12-23T04:05Z",
 "research": [
+{
+"title": "Radiomics of Advanced Diffusion MRI: Can Microstructural Changes Be Distinguished From Statistically Significant Data Inversion Artifacts?",
+"source": "NMR in biomedicine",
+"date": "2026-12-23",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224841/",
+"doi": "10.1002/nbm.70471",
+"authors": "Robustelli Test A, Brero F, Lascialfari A et al.",
+"tags": [
+"Diffusion"
+]
+},
 {
 "title": "Gadoterate Meglumine (Dotarem) and Gadodiamide (Omniscan) Have Comparable Efficacy and Short-Term Safety for High-Field Magnetic Resonance Imaging of the Canine Brain",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187979/",
 "doi": "10.1111/vru.70286",
 "authors": "Phillips MK, Hecht S, Bussières G et al.",
@@ -16,7 +27,7 @@
 {
 "title": "Magnetic Resonance Imaging Findings in the Brains of Horses With Equine Protozoal Myeloencephalitis",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187966/",
 "doi": "10.1111/vru.70284",
 "authors": "Donoghue EM, Garrett K, Wethington AB et al.",
@@ -27,7 +38,7 @@
 {
 "title": "Cine Cardiac Magnetic Resonance Feature Tracking for Left Ventricular Strain Assessment in Healthy Dogs: Reproducibility, Repeatability, and Effects of Slice Thickness",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161246/",
 "doi": "10.1111/vru.70291",
 "authors": "Lee SK, Lee HW, Jin W et al.",
@@ -38,7 +49,7 @@
 {
 "title": "Routine Urinalysis Assessment After Recent MRI Using a Gadolinium-Based Contrast Agent: A Prospective Paired Study in 30 Dogs Without Advanced Kidney Disease",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161241/",
 "doi": "10.1111/vru.70290",
 "authors": "Bellon R, Fritz J, Rannou B et al.",
@@ -50,7 +61,7 @@
 {
 "title": "Spinal Cord Tissue Motion Assessed by Phase-Contrast MRI: Pilot Study in Six Healthy Beagle Dogs",
 "source": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161234/",
 "doi": "10.1111/vru.70288",
 "authors": "Petermann CR, Balédent O, Liu P et al.",
@@ -61,7 +72,7 @@
 {
 "title": "A Fully Open-Source Framework for Streaming and Cloud-Processing of Low-Field MRI Data",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43160320/",
 "doi": "10.1002/nbm.70464",
 "authors": "Guallart-Naval T, Stairs J, Algarín JM et al.",
@@ -72,7 +83,7 @@
 {
 "title": "Keyhole-Accelerated Free-Breathing CEST MRI of the Mouse Liver Detects Hepatic Creatine Depletion and Lipid Accumulation Due to Fasting",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43154615/",
 "doi": "10.1002/nbm.70465",
 "authors": "Ahasan Z, Condo S, Laney V et al.",
@@ -85,7 +96,7 @@
 {
 "title": "Motion Robust Parallel Transmission Excitation Pulse Design for Ultra-High Field MRI",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43152207/",
 "doi": "10.1002/nbm.70444",
 "authors": "Kopanoglu E, Watkins L, Plumley A et al.",
@@ -96,7 +107,7 @@
 {
 "title": "Boundary-Railing of Conventional NLLS Fits as an Assumption-Free Pseudo-Diffusion Identifiability Diagnostic in IVIM MRI: Quantifying Bound-Pinned Pseudo-Diffusion Failure Modes Across Open Human-Abdominal Diffusion MRI Cohorts",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43134075/",
 "doi": "10.1002/nbm.70467",
 "authors": "Karlin A",
@@ -108,7 +119,7 @@
 {
 "title": "Improved Precision of High b-Value In Vivo Cardiac Diffusion Tensor Imaging on a Commercial Ultrahigh Performance Gradient MRI System",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43094285/",
 "doi": "10.1002/nbm.70443",
 "authors": "Cook M, Garrett T, Kara D et al.",
@@ -120,7 +131,7 @@
 {
 "title": "Quantitative MRI Relaxation Parameters for Hypoxia Assessment in 3D Cancer Cell Spheroids",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43081891/",
 "doi": "10.1002/nbm.70447",
 "authors": "Abarashi M, Fallone CJ, Peterson TA et al.",
@@ -131,7 +142,7 @@
 {
 "title": "EffNetV2M-ViT: A Hybrid Deep Learning Model for MRI-Based Differentiation of Glioblastoma and Brain Metastasis",
 "source": "NMR in biomedicine",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43074481/",
 "doi": "10.1002/nbm.70438",
 "authors": "Berg M, Haleva E, Ben-Eliezer N et al.",
@@ -671,19 +682,6 @@
 "tags": [
 "Body"
 ]
-},
-{
-"title": "Deep learning-based super-resolution reconstruction for improved image quality in shoulder MRI",
-"source": "European journal of radiology",
-"date": "2026-10-10",
-"url": "https://pubmed.ncbi.nlm.nih.gov/42874216/",
-"doi": "10.1016/j.ejrad.2026.113282",
-"authors": "Yuan W, Luo W, Zhao Y et al.",
-"tags": [
-"AI",
-"Fast imaging",
-"MSK"
-]
 }
 ],
 "advances": [
@@ -1167,12 +1165,44 @@
 ],
 "news": [
 {
+"title": "Volunteers Needed for Brain MRI Breathing Study",
+"source": "The University of Maryland, Baltimore",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0xFUE5hN1U1X3V2RkpRamFPUFhGLWJabHd0WEpTNWpacHBveW0xOExacDVtT2hiZUFyMTJ6eGh5eTYwUFRrUXp1aVRkcV82M1VSX3dFY0pTVlhpTmpOVWsyUGhFTHRibmZGNDlUaVFxYTA3akItVnU3TE4wRExhSU5RVVJBcXZqWkRsc29MNTFtdXlhRXhlYllXZTBkVjdUeDZLXzlEazF1bktKbTItU2RRMA?oc=5",
+"tags": [
+"Neuro"
+]
+},
+{
+"title": "MRI reveals differences in memory tests between women, men",
+"source": "AuntMinnie",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHY2WmNtMkdnLVJWM08xVHM0blpYZUtCMk1HWlF2M3lNMjdySU94dVR4N1c5Z09pZ2NMMGhxMi1LZWpGUFFSZEFuMVlfQjE3NTlpTjRobzd3RzVJZjRHbUxUdDdWRU9jZWlYdmI2aUh3UzlvdkhGUXl1NjdPbS1rVzZZUDBOWmhmWnRSY2ZhYUp2Yk0zMVM5RGlTT0tmbzVVLU1xYjNuSHRRODItSWZ0dmlNNjRLTGROT01v?oc=5",
+"tags": []
+},
+{
 "title": "The portable MRI scanner that could bring cheaper, better care around the world",
 "source": "The Observer",
 "date": "2026-12-21",
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDUzQWlOTExkclBKcG8tLWg0alZTMnZKc0VTcUFTYi1BX3VfcHBiM3huNG82Mmc3NzFQNkRhdzVhTWtoUmNMTy1IbzdjVldBZWZqZWNHOFZWbHh3TXRMS3haQURUVW9IcXp4ZWMyQkxUSWdaMDItWVVlMkVIN04zNmpucWx2bnBYaFVINVJyTEFzZHlrV3VzQ2dDQm9ZMzhOWlEyMVpTWW5pMk5mTGNXVVNyVFNqTjJ1cndJXzhFQWYyMW8?oc=5",
 "tags": [
 "Low field"
+]
+},
+{
+"title": "Many cancers detected on elective whole-body MRI have no standard screening test, new data suggests",
+"source": "Radiology Business",
+"date": "2026-12-21",
+"url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQejg0X1dtQlYyVjdkUXo4SW83a2FJQ1JYc0ZTWGdCSjNqTER0T3NKdmhMbC1uZG8xeUZZQVFoRzdpT3N4RkNkY1BjeFZDRG13a24wWFRfQjNaRDRtb0dxOE1CbGV0LWFHNFZ1dkxmX05HamdwV09SNHRoRGs1eXRrclIwMFdqQzM4cWdfemhfckVQNmV1VVBxaERvb1hDenVNdDNsQlh0bmt1dWRSbnlrMVZsVnBTbWxoNXYzb2JnalZIOHJuUzNGQmc0Y0JPc0N1NE4ybS1SQWpWbnFLUXRXWjlSN2ctcWxFQWpVekVIdTVxZmg5UTlXN0x6UHctaXF5ak1aeVJkRQ?oc=5",
+"tags": []
+},
+{
+"title": "Subtle Medical Adds ANVISA-Approved PET and MRI AI Tools in Brazil",
+"source": "Applied Radiology",
+"date": "2026-12-18",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjVSN1BYQ21LQWZtakNWS0xyVzV3S1VOWEZ1aTRfVnRIY1NkelNtR3RNcGRYX0thNllLZmNTd21ZaEs5dGlGcy1ReWNaTEFtZFJmNzVHSjZOdUtNNTZwWi1weXRxTnNuM2M4UHhNMG1vT1BSQWNpRTNCNkJSeEc4S3VDbzR0bFQwOWRLNlY5Z085cE05VGxrLVFRcV9NLU1oVmdxTTVhbw?oc=5",
+"tags": [
+"AI"
 ]
 },
 {
@@ -1183,15 +1213,6 @@
 "tags": [
 "AI",
 "Neuro"
-]
-},
-{
-"title": "Subtle Medical Adds ANVISA-Approved PET and MRI AI Tools in Brazil",
-"source": "Applied Radiology",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjVSN1BYQ21LQWZtakNWS0xyVzV3S1VOWEZ1aTRfVnRIY1NkelNtR3RNcGRYX0thNllLZmNTd21ZaEs5dGlGcy1ReWNaTEFtZFJmNzVHSjZOdUtNNTZwWi1weXRxTnNuM2M4UHhNMG1vT1BSQWNpRTNCNkJSeEc4S3VDbzR0bFQwOWRLNlY5Z085cE05VGxrLVFRcV9NLU1oVmdxTTVhbw?oc=5",
-"tags": [
-"AI"
 ]
 },
 {
@@ -1220,13 +1241,6 @@
 "source": "Dealroom",
 "date": "2026-12-15",
 "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3hJZnRmLVVzeVJZQTdTakRuN3c3cjQwSHZuV2hXb3p0dTJUbnI1Y2N4bVFobU9UYkxsX3BuN1JyN1VNY1lzcXM0azh0SXR0VlROcE53SGFtZkEzaS05STJVT0M3SU9QRW5Gbl9DczQxS2U1SUJFcV9tY2lFZjFaU1BDSE9wN0J5cnlVSTVYVFpkYVBiREVPSUJLVWJYbFE?oc=5",
-"tags": []
-},
-{
-"title": "NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program",
-"source": "Quantum Computing Report",
-"date": "2026-12-15",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMG5NbjJ5QkI2Q3ltVEhfY1p2ZG82LTlyOFlQU1JsQ0ktTzNwUzM0dEhIUEZIaWhHT01nbTUweXJhS29zMnM5bVZBWGQ0MjZQYzhaak1zVnN5c29SSlU5YWZBTjU2dFV4Q1A2dXF5MFZGNndBWWFYb29iSzJTeW1fWUxRNGh2b2xyZlVWbWFUbXY3R0ZFak94bU40MVNpajc0S29XVTFnQTNTN2FsS18zV0xiWU90UFhfSUNSanlnLVMzcXpZM3BBZVBFV0RYR1pDa3hQUHZXT29lWjIy0gHiAUFVX3lxTE02dlM2WmVEb0wwSzhsLVFpLU0wZVozeVhfb2RrWDhEY2ZubXl2VGhPMkZSOTc2bHNSVWJIYUFlLTVXa28wUVkySFdMaVo2Xzk4SjVKR3VWeUNGR2tkdXlSNUZrcDF6MWdXb050b0U4XzI3TS16bWN1OC1OVVEwT0dqRkMtZ3V5WVQwdUxaOGw2TWNDb1A1OFFHa2xfb296YnBVNEVzU3ZQazkwU3N2UFhsYlp3X3FtZWF4TENRRmpqM2xkWVhVOVhRQV9pYnBsYWpmR2x3dHdjMm16ZHlYLWZabmc?oc=5",
 "tags": []
 },
 {
@@ -1275,24 +1289,6 @@
 ]
 },
 {
-"title": "Breast cancer: MRI shows which patients can skip radiotherapy after surgery",
-"source": "healthcare-in-europe.com",
-"date": "2026-12-13",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5",
-"tags": [
-"Body"
-]
-},
-{
-"title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
-"source": "Nature",
-"date": "2026-12-12",
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKS3JtY3ZURk9meDdwRERtUE9hcTI3em5Yd21uU3FRbDNTWE1RNjFDXy13MGZLQU1fTjlIZ0hsWDhjcW1uaDdyemxzakFfdmRJSWh5Z1NvOEpxc1RaTnZ3?oc=5",
-"tags": [
-"Neuro"
-]
-},
-{
 "title": "Korea University Guro Hospital adds Siemens Healthineers’ 3T MRI to boost diagnostic capacity",
 "source": "Korea Biomedical Review",
 "date": "2026-12-10",
@@ -1305,6 +1301,15 @@
 "date": "2026-12-10",
 "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUERGNDROZmRJRTd5MkJSSHJPVFZBOFJYTHJzNG5DOEdoRzBweW1Kc01RVjNYSXdHRTZHZjN0dVV5NEZOcnQzNnNiRmw5cmczY09YVmM1M2dGSmluNl9ILTFoSV9BeHZDMTZFSzdKWVBUUGhha2VFSXE1MExmZTY2X0dzX2FYRWNWR1JJM3N0ZlJ6Q09JWUpnRmsyYmRMdHFzZUxKb3E2MW9FRGJrWDN4aEtHbF9TdHc4YldjTFB2OFZNLVJLQWZKLThiTGZsRXhfdy1aVkR5OXJrZw?oc=5",
 "tags": []
+},
+{
+"title": "Preoperative MRI helps early breast cancer patients skip radiotherapy",
+"source": "News-Medical",
+"date": "2026-12-10",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGVHaE16OVFwdENwSENaQk9kbTJhWEZCcXROVl9XWl9BZzVJaHFTMDRQdTFkQTFfU2g4cTMzQnJ6M1Y5cXNZZm1nT21UN0ZIdkNLX2hxSGQwTjZJcl9tYUtYSmNDZkcwdmQyd0hDc2ZYX1RwQmoySnE0WGVZakJwV3l5eEszeFVHLUp3QjdzR2hxSGg2aHFiRVRLOW9LckhIS1dfSmY3SzZGTGk4NnA1S0JTQW9sYnNo?oc=5",
+"tags": [
+"Body"
+]
 },
 {
 "title": "Self-service MRI chair aims to ease hospital staff shortage",
@@ -1343,33 +1348,41 @@
 ]
 },
 {
+"title": "Similar Efficacy, Safety Seen With Low-Dose Gadolinium MRI",
+"source": "Medscape",
+"date": "2026-12-08",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDZmZXF4YUVQRHRfM3NiQllQd29vRFZWbFVFVmZuN1B4MmtTSzk2RjdWWVlpT1M2RWs0bHN5ODN6WFY5cGZ2Z1AtVEJtYkd4eGxxdnM4RmpwdlFGQks4TVJVbUtZMmNuMFVoa012RC1jWDBlWkR6aklodEFhMVNYVWYyS01ZSWpBN3pGWDE2X3VNMW9yNjhwcEMxUDdaUWJnQlBnWQ?oc=5",
+"tags": [
+"Safety"
+]
+},
+{
 "title": "Podcast: What the hospital changed post-MRI incident",
 "source": "AuntMinnie",
 "date": "2026-12-08",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDFHSVFKX3VqU1VUclNUaWVhR1N6WnBGVEtKV0YtNkZjanRpeW9UWG5Ja0VhRXh0aklZelBFMWVaTU9SVXlvaEhLaEstbUhDWVFYVnI5Tm1ZR1JlZ044QlkyTWxyMXlLUy1zQ2EtYTdINnBaLTZQSldUZzlrOW90N3FvVWRNRHdncGpSWXoxWWtLZXBRaXJmWW9UYllDUVNSMzdHcEpZUmFhM2p3MnN3?oc=5",
 "tags": []
-},
-{
-"title": "Software Can Measure Brain Tumor Marker on Standard MRI Scanners",
-"source": "Imaging Technology News",
-"date": "2026-12-08",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWYxb3ZSUlFwRWlaSmswX202b0dUeDhUSlpvRGh6NTRPdTRXS3NJRUplOUV6R3RxWTVLVEVqSHhaWTR6UWRDc0ZZNFZyMG5qbVg5eFk3ZEo0VVh6MGlzM0x4Uzlkb1IzVDN6aWxTUk9qRHotVzBQS2RLbkMtcWd6YnRBa3JSTUtkbDJvOHV6S1lSeXNka2NHUENJbw?oc=5",
-"tags": [
-"Neuro"
-]
-},
-{
-"title": "2MM: AI Roundup- PTSD Prediction, Gait as a Biomarker, Faster Cardiac MRI, and Perinatal Mental Health Chatbots [November 12th, 2026]",
-"source": "2 Minute Medicine",
-"date": "2026-12-08",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVlldE5NeER5UVE1cnktQXo0b0JIcGZrM0o5TDVIYkxHdmlad3pYdWVPb2l3Ym5iMHR3RXRrWnhCUXBSbDg5MC1nZXJiVVB6MFNvalBZSTJVZVhxNnl6MUNFaGhaVjJxNlp3T3BheU9tTmpLWXd4eGI1U2t5a1d2aGx4aVUwQy00a043QmpLZFEyYVVRSE02eURFRnF4SmZTTWp3VllWNmdRRlE4bTlVbFF4VDhqbWEzT25aRU9jbV9RM3MyNW5MVS1lN081YkZXenA3Zk1B?oc=5",
-"tags": [
-"AI",
-"Cardiac"
-]
 }
 ],
 "incidents": [
+{
+"title": "MRI safety, workforce anxiety top most-read stories of 2026",
+"source": "AuntMinnie",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXM2VWtQZWdQT08tYzNOcTJ1a2h5Szlic0R0YkpZd1ZXSl9KdEIyNWd6dDkzWEVxdGxCenF4TnVLTTc5dUxSR0huamFGaHFaMExwbnQ1SFMtOGtXa1VzSk9WSjMtVzZSYTlTOXctRjRSRnJWSklfQmZIOFBsUmpabkFEeU5qNldhNlVpaFc4aHFPT0RNWUF3SUREMU95ZjcxVlR2OEhXNE80MERDZWtZNmpoakU3UExzSTBR?oc=5",
+"tags": [
+"Safety"
+]
+},
+{
+"title": "Beyond the gown: How modern clothing has complicated MRI safety",
+"source": "Pittsburgh Post-Gazette",
+"date": "2026-12-11",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5keVR1N3JtNXp6R2s2U3lEMEdlUnNnSFo4b1dpSUM0cmI2SUx3UmhJYlZHdXVTeDgwMHByMGZCMUxwaUN5Y0VlS3dnOEkzbzVnbjR4V0M5TFJDRG5yXzViZDFWc3phM29NeGwxZEdCdWZ1RVVNeWtiUDVNWWlMSjQ?oc=5",
+"tags": [
+"Safety"
+]
+},
 {
 "title": "Podcast: California report reveals MRI safety jurisdiction limits",
 "source": "AuntMinnie",
@@ -1433,6 +1446,13 @@
 "tags": [
 "Safety"
 ]
+},
+{
+"title": "Woman Sues Radiology Clinic After Husband Was Sucked Into MRI Machine by His Metal Necklace and Dies",
+"source": "globemagazine.com",
+"date": "2026-04-17",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcms4T1lZOXBZbklxa0laa3dRMV8xRVd0clpxcXlCUkxCWWxJc2xIM2FTcW00aWd5OFhSTktET05uaEdzeWpaZ1p2Y1ctVzl4VmdIMUdsMkhqNktyc1V5a29vRGFUWXQycUItZS1LTHdid0hJQ09NNlVhLTFjSDhXdTRYcWY4T2xIeTRpWjBsQnQ0aGVfM2FpY0FhZUVRYmdNaHJ2Y1ctYUp3QlFnck43MVV0NzdHMGdHdHhmT2tScTJDTW5US3c?oc=5",
+"tags": []
 },
 {
 "title": "Widow of man fatally sucked into MRI machine files lawsuit against New York clinic",
@@ -1742,15 +1762,15 @@
 "trends": [
 [
 "Neuro",
-100
+98
 ],
 [
 "Body",
-46
+47
 ],
 [
 "Diffusion",
-28
+29
 ],
 [
 "AI",
@@ -1766,7 +1786,7 @@
 ],
 [
 "Quantitative",
-17
+18
 ],
 [
 "Cardiac",
@@ -1789,5 +1809,5 @@
 2
 ]
 ],
-"research_total": 2772
+"research_total": 2811
 }
