@@ -1,10 +1,10 @@
 {
-"updated": "2027-01-01T04:09Z",
+"updated": "2027-01-02T03:59Z",
 "research": [
 {
 "title": "The Effect of Microstructural Variations and Noise on Diffusion Tensor MRI of Dense Connective Tissue Using Large-Scale Simulations",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2027-01-02",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43253013/",
 "doi": "10.1002/nbm.70472",
 "authors": "Focht MDK, Borole A, Moghaddam AO et al.",
@@ -15,7 +15,7 @@
 {
 "title": "Radiomics of Advanced Diffusion MRI: Can Microstructural Changes Be Distinguished From Statistically Significant Data Inversion Artifacts?",
 "source": "NMR in biomedicine",
-"date": "2027-01-01",
+"date": "2027-01-02",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43224841/",
 "doi": "10.1002/nbm.70471",
 "authors": "Robustelli Test A, Brero F, Lascialfari A et al.",
@@ -1216,11 +1216,37 @@
 ]
 },
 {
+"title": "Could AI Spot Dementia in the Brain Using MRI?",
+"source": "Boston University",
+"date": "2026-12-18",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOGRqcjBaSng2UWNXLUdDZTB6c0RDZ3pWdF9BV3BBR1p2c2xsRFMxVG1FSFJlY3hxcHR3V1BBZ25fS3JMUWdYMDI4ZmVsU1FCNjlJV0hKbFk3X3NOaXFwWm0xZS1rODdId2MwME1LcDBXZTJORTlqSTlUSld4Wkh3cE9VYWhNNXpjZDd6NG9tVQ?oc=5",
+"tags": [
+"AI",
+"Neuro"
+]
+},
+{
+"title": "Bringing MRI closer to patients in the Amazon",
+"source": "Siemens Healthineers",
+"date": "2026-12-18",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0T1VPQXdUUFByVFE3VmtWLVdpREZMTk5QWXVsNTlKX3IxU0VZZlAzUnQxZnZZOElXR2FsU2VIQ2ZqLXd4dzQ3OGJIZk90cWJWQ2NxVV9Jel9VX041YXR6MXI1TTNHSElfVk03NGFDY0stTkE?oc=5",
+"tags": []
+},
+{
 "title": "UD Adds New MRI To Its Research Enterprise",
 "source": "University of Delaware",
 "date": "2026-12-16",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXzNpWE5wMU5KODlYTXF5WTdKQmZ1bE1XUHFrUVpKMW1NSlgwcmVhck5vTzlKT3BlSUZlX0gwUGdObWZFZmxrTGhHM2w5TFFGMUtuTHI5QlhGREFzby1JRXllUVNQSlNOUXd2Y1E0SHEwR0xVeE9manRRYVVVdzJtZGVVZWpYVnVJN1VBSFJ4YTU3OWpSeV8wWHFlUQ?oc=5",
 "tags": []
+},
+{
+"title": "Weill Cornell opens Midtown center with photon-counting CT, 7T MRI",
+"source": "AuntMinnie",
+"date": "2026-12-16",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRVNfR1BLd3lXdzR1a2FxUS1OazFyd1dFaTQ1a3FlOVNzNjdYUnRmdjNZZE5UZktSbXY5ajRpMm9uWUw5UWNmazk2eGtkcFNYRUQxOHk0eUJYRW9sWFQwZ2xPUjFPUHFzOV9ySkhhb0UwR2VMSkdHczJXQl9Zb3h1M2ZRaExxNkN0eE8xTkVKRFYwRHRPSFVtQ2ZaNVdseDdvWmZVajVGZEgxclNNQUhmbkNqZFc5VUJNU2kyUXZTbkVBSHllcDlWcHc0aUhncXQzN3g4YWVHUWNvOFNM?oc=5",
+"tags": [
+"Ultra-high field"
+]
 },
 {
 "title": "Philips Debuts BlueSeal XE Ultra MRI Scanner",
@@ -1264,6 +1290,15 @@
 ]
 },
 {
+"title": "EU panel recommends low-dose MRI contrast agent gadoquatrane",
+"source": "AuntMinnieEurope",
+"date": "2026-12-14",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRV9oSzVac0JXbUc5Z19iQjBxWjNWZl84UF9Wdm5tM29ReHJSWG92bU1paVBxSlpGZzVSdk1YUXk5TlpCYk1FV0hlVmxhVGR1R3hyRlVQaXJ6SmhPdUtFenlaWWwzNXVnS2JqdVFKejhJbGpnMHpXTzZGYmpaNDhJc0lkNGxrWGRmRGE0ZHRFRmhjZTZFREVSb1NNWm5OaGtzYmk2djJTMndBQmFMQ09zRjFZeVBXdEs5V1djRW9FdFBobC1TZUN0eXYtMTZ5WjNCelpxcGZSRXRPYkdn?oc=5",
+"tags": [
+"Safety"
+]
+},
+{
 "title": "Meta’s brain AI rebuilds rough movie scenes from MRI scans",
 "source": "The Rundown AI",
 "date": "2026-12-14",
@@ -1271,15 +1306,6 @@
 "tags": [
 "AI",
 "Neuro"
-]
-},
-{
-"title": "EU panel recommends low-dose MRI contrast agent gadoquatrane",
-"source": "AuntMinnieEurope",
-"date": "2026-12-14",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRV9oSzVac0JXbUc5Z19iQjBxWjNWZl84UF9Wdm5tM29ReHJSWG92bU1paVBxSlpGZzVSdk1YUXk5TlpCYk1FV0hlVmxhVGR1R3hyRlVQaXJ6SmhPdUtFenlaWWwzNXVnS2JqdVFKejhJbGpnMHpXTzZGYmpaNDhJc0lkNGxrWGRmRGE0ZHRFRmhjZTZFREVSb1NNWm5OaGtzYmk2djJTMndBQmFMQ09zRjFZeVBXdEs5V1djRW9FdFBobC1TZUN0eXYtMTZ5WjNCelpxcGZSRXRPYkdn?oc=5",
-"tags": [
-"Safety"
 ]
 },
 {
@@ -1325,27 +1351,6 @@
 "date": "2026-12-10",
 "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUERGNDROZmRJRTd5MkJSSHJPVFZBOFJYTHJzNG5DOEdoRzBweW1Kc01RVjNYSXdHRTZHZjN0dVV5NEZOcnQzNnNiRmw5cmczY09YVmM1M2dGSmluNl9ILTFoSV9BeHZDMTZFSzdKWVBUUGhha2VFSXE1MExmZTY2X0dzX2FYRWNWR1JJM3N0ZlJ6Q09JWUpnRmsyYmRMdHFzZUxKb3E2MW9FRGJrWDN4aEtHbF9TdHc4YldjTFB2OFZNLVJLQWZKLThiTGZsRXhfdy1aVkR5OXJrZw?oc=5",
 "tags": []
-},
-{
-"title": "Korea University Guro Hospital adds Siemens Healthineers’ 3T MRI to boost diagnostic capacity",
-"source": "Korea Biomedical Review",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fQV9nblFsOXE2WE5EWkF0Zzk3U29NWjJ0UUxXR2JPQ2IxQ0IyeVc2Q0x3X2V4QzMwb1pCWmNrWXVDdUxOc0pIM2o3WWFBVldudzJJbmM3T3l2amp6UWttRTAyNWpWNUdpVVV1dm1B0gFyQVVfeXFMTkFKZFJleEx4Ukx0NkhLYUhUWWNfRzlIYS1sRWRVVVNqODlOQ0ZGV3A3TlQzcEhyWkMwbGpSbzJkemJhVks2LS1EaVJvVUEzRUJjcEZ4WVJpOEJIQWVnUFhQUzBOSElmYU1RaVhxM194SDVR?oc=5",
-"tags": []
-},
-{
-"title": "Self-service MRI chair aims to ease hospital staff shortage",
-"source": "IO+",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmJ6cm15SUYtQ29NSjh4bS1uRTI3dDAxT0RROFVKQVhkRDVTNVZGMFpUMFNNTmpYRms0NTk4T2FaWUZIbXcyWWltS1JGZWhmOENBMm4zSkk3MGZhU2pLWTBNM0FNOUVfZDJONjBWTVE1QWlsVFRWRWJNSUQtYzNPV21vVnpIQThPRmJsd2tMWQ?oc=5",
-"tags": []
-},
-{
-"title": "MRI may help identify patients who can safely avoid radiotherapy",
-"source": "Breast Cancer Trials",
-"date": "2026-12-10",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU5Vcmt4TmdEenFwenVQZENJNWZyT0FvaFRSNExPaVRlZmhPUmFUV0l4QVdNZnhNMXZ3c0pieFBvZzRONVB6MU45NVNaZG41STh2YzR1eHpXai1vUVhwS1oxZjNucnlsRFdiZlg2Qno4VnRTMldfZm40dlRXTnBLMDlLVkVxRU1vY1lBYnlvVVNrRVJUUkNCY1R0WW9BZnBBRDRfTjFRQk5Td3VYRVFhc0lqYWtld0l4aWc?oc=5",
-"tags": []
 }
 ],
 "incidents": [
@@ -1375,13 +1380,6 @@
 "tags": [
 "Safety"
 ]
-},
-{
-"title": "Ogun govt approves key road projects, advanced MRI machine",
-"source": "Galaxy Television",
-"date": "2026-11-10",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHNXVG9LVHlOQVZRMjNsTXYzenlSRzcxdG9kcDBoeHdLbFh4OUpZcTM0bzFpM25fbXB0cTB5by1VcU9LUjVmdGIzQ21meFNyVmxiRUZQZVVwSzhVMXNrOWN2dERUWVRybE1rRjJLZV9VTHRHT2dtSW1vNGMzZFRhU1VINTh1a1RBTU5IcFRlV0NxeXRobTFjYjBFcnBKY1lUQUR6N2J1SQ?oc=5",
-"tags": []
 },
 {
 "title": "Podcast: California report reveals MRI safety jurisdiction limits",
@@ -1439,6 +1437,13 @@
 ]
 },
 {
+"title": "Fire crews respond to Topeka ER & Hospital following MRI machine incident",
+"source": "WIBW",
+"date": "2026-05-18",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ1g2elRsQ0h3WW9aRTlSTUF4cXM4VC11NE9PSEkwVDE5cmk2c1BId3JpQUlIRnQtNzFQMWRaMDZwaXFLN21TbmJBVW81N20xM3hZbTJ3U1otWFlZYmVobjBiLW9FNjI4Vm5YNkVCZGhrOG9GZHphQ01tSzdQQlJlc1VYV3NPUlBtU1RJbmc5OUhLMllqWkpoYXB4NkxVYXhYRFBV0gG3AUFVX3lxTE9Pb2FYaHRfSXBMWjdjX1dfWGczanVhUTJDT1lfOHZ1ZWtBV1hPc0preVhEYS1rOGhVbko0MWRjUDNJMHRjZ3VVZ2pCbGxYRGpyRFdEazJ0ZVd6eVIxdmxFNU9KcEo5VGRwaVFRRkR0VTh2YU5zZmZ2cC1VOVl1dm9lY1FWWjBzajNIanhld3VUSUZBYlFUSkl6U3N5cXNYSFljdm5td0syaEFlNHRGLTg0Mlkxal9Haw?oc=5",
+"tags": []
+},
+{
 "title": "Woman Sues Radiology Clinic After Husband Was Sucked Into MRI Machine by His Metal Necklace and Dies",
 "source": "globemagazine.com",
 "date": "2026-04-17",
@@ -1446,17 +1451,17 @@
 "tags": []
 },
 {
-"title": "Widow of man fatally sucked into MRI machine files lawsuit against New York clinic",
-"source": "WCNC",
-"date": "2026-04-16",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWNFdW5ZeV9lcFhtZXpqTE9IakhvQjNpR0pLWWtxQ3R0WW9ZdWVyQWphMkppOW91LVAtR1J4cTd5cGFKMkdtajRRdXBqMjlOdVEtQkc1V19sZzVFeE55OVU4eVFzUjhPZlYteU1RUTlLVGl5UkFFNi1pLWNuYndweFM1bE1feFY2NFFpLU1ldWQ3aTl4MlpULXEyZFF4elNYbnE4LUQ1UXFDOHd5MDlZMDRmWS1Nai1qOWpwNkNwNHB3d25LeEVwYXl4aDYxeWhtNzg4ejJR?oc=5",
-"tags": []
-},
-{
 "title": "Wife of Man Who Was Fatally Sucked into MRI Machine While Wearing Metal Necklace Files Lawsuit Against Clinic",
 "source": "People.com",
 "date": "2026-04-16",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOGVYSGtWSkRwWEM3RjI0dUIxdTNiRHVFUTVVeXZTSzJsODhGeWRIb05yMFpRNWh5ZUp5RnRac0hvTVNUVV8xbUZpc3ozWkMtRU5Qc2ZNWHFRQnhuenEzS3dQSWRYWGo1aGZfbkdTdEJwZEpncVNaclZjUm5uWVdZNGs2NlVZbjJxRFNPQXFyVnM4MjhsYkVwRW9iWjRJeVFMbXhRQ0p5S0Y4X2tub2E0?oc=5",
+"tags": []
+},
+{
+"title": "Widow of man fatally sucked into MRI machine files lawsuit against New York clinic",
+"source": "WCNC",
+"date": "2026-04-16",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWNFdW5ZeV9lcFhtZXpqTE9IakhvQjNpR0pLWWtxQ3R0WW9ZdWVyQWphMkppOW91LVAtR1J4cTd5cGFKMkdtajRRdXBqMjlOdVEtQkc1V19sZzVFeE55OVU4eVFzUjhPZlYteU1RUTlLVGl5UkFFNi1pLWNuYndweFM1bE1feFY2NFFpLU1ldWQ3aTl4MlpULXEyZFF4elNYbnE4LUQ1UXFDOHd5MDlZMDRmWS1Nai1qOWpwNkNwNHB3d25LeEVwYXl4aDYxeWhtNzg4ejJR?oc=5",
 "tags": []
 },
 {
@@ -1481,6 +1486,15 @@
 "date": "2026-04-08",
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWVGhJNlNGVzMyb2N2NW1hdXktY1ZCaVpPMHhuQmVpbXc0cUxmMnduVTFyMm9fVHNYV2xhMGgwaF8yaUp2V3dCV1NmenY5YlJvSnI1Q1BYUXJZUmpRU3JXMjl0VU5FNjFVVGJfREFndjJRNmd0UnZsS1RR?oc=5",
 "tags": []
+},
+{
+"title": "Knowledge attitudes and practices regarding MRI safety among healthcare providers and patients/family members in China",
+"source": "Nature",
+"date": "2026-03-23",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZS0VJb3pHUy1va1hDcnZLcGEtWHlncFZJeXE1NW1pVkR0MDNFcUxoS1dKVWpNUGhMTi1SQ0V1NUhwNEc2bFZoNFNMRS13OTU2RlJta0R2U094WVQ2WU4w?oc=5",
+"tags": [
+"Safety"
+]
 },
 {
 "title": "National Quality Forum highlights key MRI safety issue on list of ‘serious reportable events’",
@@ -1748,11 +1762,11 @@
 ],
 [
 "Body",
-44
+42
 ],
 [
 "Diffusion",
-26
+25
 ],
 [
 "Fast imaging",
@@ -1764,7 +1778,7 @@
 ],
 [
 "MSK",
-19
+18
 ],
 [
 "Quantitative",
@@ -1772,7 +1786,7 @@
 ],
 [
 "Cardiac",
-13
+14
 ],
 [
 "Safety",
@@ -1780,7 +1794,7 @@
 ],
 [
 "Spectroscopy",
-9
+8
 ],
 [
 "Ultra-high field",
@@ -1791,5 +1805,5 @@
 3
 ]
 ],
-"research_total": 1856
+"research_total": 1816
 }
